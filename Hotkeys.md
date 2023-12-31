@@ -1,5 +1,3 @@
-# Hotkeys
-
 Commands with function keys (**F?**) are executed immediately,
 modifier keys (**ALT**-**?**) only make typing easier.
 

@@ -9,6 +9,7 @@ modifier keys (**ALT**-**?**) only make typing easier.
 | **F4**        | savereg |
 | **F5**        | loadreg |
 | **F6**        | dump    |
+| **F7**        | sercons |
 | **F8**        | cls     |
 | **F10**       | exit    |
 | **ALT**-**C** | conv    |

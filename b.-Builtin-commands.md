@@ -168,7 +168,7 @@ and the result is placed in _$TARGET_.
   Copy numeral data between connections (_con?_). Number of connection
   (_con?_) must be between 0-7, register start _ADDRESS_ and the
   _COUNT_ must be between 1-9999.
-* **sercons* [_dev?_]
+* **sercons** [_dev?_]
   Open a simple serial console. Data traffic is logged to the project directory
   named _console.log_. Number of device (_dev?_) must be between 0-7.
 * **serread** [_dev?_] [_$TARGET_]

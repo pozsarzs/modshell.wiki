@@ -5,6 +5,14 @@
   Show short description of the useable commands.
 * **help** set  
   Show usage of help command.
+* **pause**
+  Wait for a key press.
+* **pause** 5
+  Wait for 5 sec.
+* **pause** "Press\ any\ key\ to\ continue..."
+  Show message and wait for a key press.
+* **pause** $MESSAGE 5
+  Show message from $MESSAGE and wait 5 sec.
 * **print** $a  
   Print value of the $a variable.
 * **print** "Hello&nbsp;world!"  
@@ -126,6 +134,18 @@
 * **copy** con0 ireg con2 hreg $a $b  
   Copy input register content of the connection #0 to holding register content of the
   connection #2 from address value of the $a to $a+$b.
+* **sercons**
+  Open serial console with requesting device number.
+* **sercons** dev0
+  Open serial console with dev0 device.
+* **serread** dev0
+  Read string from dev0 device and write to screen.
+* **serread** dev0 $TARGET
+  Read string from dev0 device and write to $TARGET variable.
+* **serwrite** dev0 "The\ quick\ brown\ fox\ jumps\ over\ the\ lazy\ dog."
+  Write string to dev0 device.
+* **serwrite** dev0 "$MESSAGE"
+  Write string from $MESSAGE variable to dev0 device.
 
 <a name="file-operation-command"></a>
 

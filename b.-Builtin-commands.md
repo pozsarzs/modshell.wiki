@@ -25,6 +25,10 @@ Notes:
   Exit from program.
 * **help**  
   Show description or usage of the builtin commands.
+* **pause** [_"MESSAGE"_] [_[$]TIME_]
+  Print a message and wait for a keystroke or specified time.
+* **pause** [_$MESSAGE_] [_[$]TIME_]
+  Print a message from variable and wait for a keystroke or specified time.
 * **print** _dinp_|_coil_|_ireg_|_hreg_ _[$]ADDRESS_ [_[$]COUNT_]  
   Print content of the one or more registers. Register start _ADDRESS_ and
   the _COUNT_ must be between 1-9999.
@@ -148,7 +152,6 @@ and the result is placed in _$TARGET_.
 
 ### Communication commands
 
-
 * **read** _con?_ _dinp_|_coil_|_ireg_|_hreg_ _[$]ADDRESS_ [\f[$]ICOUNT]  
   Read one or more remote registers. Number of connection (_con?_)
   must be between 0-7, register start _ADDRESS_ and the _COUNT_ must be
@@ -165,6 +168,17 @@ and the result is placed in _$TARGET_.
   Copy numeral data between connections (_con?_). Number of connection
   (_con?_) must be between 0-7, register start _ADDRESS_ and the
   _COUNT_ must be between 1-9999.
+* **sercons* [_dev?_]
+  Open a simple serial console. Data traffic is logged to the project directory
+  named _console.log_. Number of device (_dev?_) must be between 0-7.
+* **serread** [_dev?_] [_$TARGET_]
+  Read string from serial device to variable _$TARGET_ or write screen.
+  Number of device (_dev?_) must be between 0-7.
+* **serwrite** [_dev?_] _$MESSAGE_
+  Write string to serial device from _$MESSAGE_.
+  Number of device (\fIdev?\fP) must be between 0-7.
+* **serwrite** [_dev?_] _"MESSAGE"_
+  Write "MESSAGE" to serial device. Number of device (_dev?_) must be between 0-7.
 
 <a name="file-operation-command"></a>
 

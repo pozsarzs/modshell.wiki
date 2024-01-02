@@ -35,8 +35,8 @@ source/destination directory.
 ### File operations
 
 The command line history can be exported to a text file and provides it with the
-appropriate 'shebang' for the installation method and operating system (eg.
-#!/usr/local/bin/modshell). You can easily create a script from this raw file.
+appropriate 'shebang' for all operating system. You can easily create a script
+from this raw file.
 
 Device, protocol and connection settings can be saved and loaded in their own
 format. During saving, three typed files are created, with the following
@@ -47,6 +47,9 @@ two typed files are created, with the following extensions: BDT, WDT.
 
 One or more same type registers can be exported to file. During saving, one text
 file is created, with CSV, INI or XML extension.
+
+The program has a simple serial console whose traffic is logged in the project
+directory as console.log.
 
 On exit, the command line history and full screen mode command line colors are
 preserved.

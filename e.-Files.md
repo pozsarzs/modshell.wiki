@@ -1,6 +1,8 @@
 * **modshell.ini**  
   General configuration file in user's directory on Windows or Unix-like system
   or in the settings folder of the program on DOS.
+* **console.log**
+  Serial console traffic.
 * **scriptfiles[.bat]**  
   The script file is used for batch execution of ModShell commands. The commands
   must be entered in the same form as if we were working in the built-in command

@@ -1,6 +1,12 @@
 ### General commands
 
 
+* **echo*
+  Query local echo status.
+* **echo* on
+  Enable local echo it for serial connections.
+* **echo* hex
+  Enable local echo with hexadecimal representation of the bytes.
 * **help**  
   Show short description of the useable commands.
 * **help** set  
@@ -9,10 +15,8 @@
   Wait for a key press.
 * **pause** 5
   Wait for 5 sec.
-* **pause** "Press\ any\ key\ to\ continue..."
-  Show message and wait for a key press.
-* **pause** $MESSAGE 5
-  Show message from $MESSAGE and wait 5 sec.
+* **pause** $time
+  Wait for value of the $time sec.
 * **print** $a  
   Print value of the $a variable.
 * **print** "Hello&nbsp;world!"  
@@ -140,12 +144,12 @@
   Open serial console with dev0 device.
 * **serread** dev0
   Read string from dev0 device and write to screen.
-* **serread** dev0 $TARGET
-  Read string from dev0 device and write to $TARGET variable.
+* **serread** dev0 $target
+  Read string from dev0 device and write to $target variable.
 * **serwrite** dev0 "The\ quick\ brown\ fox\ jumps\ over\ the\ lazy\ dog."
   Write string to dev0 device.
-* **serwrite** dev0 "$MESSAGE"
-  Write string from $MESSAGE variable to dev0 device.
+* **serwrite** dev0 "$message"
+  Write string from $message variable to dev0 device.
 
 <a name="file-operation-command"></a>
 

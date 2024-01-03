@@ -21,14 +21,15 @@ Notes:
 
 * **date**  
   Show system date and time.
+* **echo** [_off_|_on_|_hex_]
+  Query local echo status or enable/disable it for serial connections.
+  Hex means the hexadecimal representation of the bytes.
 * **exit**  
   Exit from program.
 * **help**  
   Show description or usage of the builtin commands.
-* **pause** [_"MESSAGE"_] [_[$]TIME_]
-  Print a message and wait for a keystroke or specified time.
-* **pause** [_$MESSAGE_] [_[$]TIME_]
-  Print a message from variable and wait for a keystroke or specified time.
+* **pause** [_[$]TIME_]
+  Wait for a keystroke or specified time.
 * **print** _dinp_|_coil_|_ireg_|_hreg_ _[$]ADDRESS_ [_[$]COUNT_]  
   Print content of the one or more registers. Register start _ADDRESS_ and
   the _COUNT_ must be between 1-9999.

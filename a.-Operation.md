@@ -51,6 +51,5 @@ file is created, with CSV, INI or XML extension.
 The program has a simple serial console whose traffic is logged in the project
 directory as console.log.
 
-On exit, the command line history and full screen mode command line colors are
-preserved.
+On exit, the command line history, echo mode and colors are preserved.
 

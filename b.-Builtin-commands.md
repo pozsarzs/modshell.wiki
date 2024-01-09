@@ -10,7 +10,7 @@ Notes:
 
 * **cls**  
   Clear screen.
-* **color** _FOREGROUND_ _BACKGROUND_  
+* **color** _FOREGROUND_ _BACKGROUND_  _RXDTEXT_ _TXDTEXT_
   Set foreground and background color in full screen mode.
 
   _Colors:_  

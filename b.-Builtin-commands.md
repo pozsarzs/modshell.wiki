@@ -214,9 +214,9 @@ in the program directory).
 
 ### Script operation command
 
-* **list**
+* **list**  
   List loaded script.
-* **loadscr** _[$]PATH_AND_FILENAME_
+* **loadscr** _[$]PATH_AND_FILENAME_  
   Load settings of device, protocol and connection from own format files.
-* **run** _[-s]_
+* **run** _[-s]_  
   Run loaded script. '-s' parameter means step-by-step program execution.

@@ -177,7 +177,7 @@
 
 ### Script operation command
 
-* **loadscr** /home/username/Desktop/dt510
+* **loadscr** /home/username/Desktop/dt510  
   Load dt510 scriptfile other directory.
-* **run** -s
+* **run** -s  
   Run loaded script step-by-step.

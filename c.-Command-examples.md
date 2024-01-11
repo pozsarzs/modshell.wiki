@@ -172,3 +172,12 @@
   Save settings of device, protocol and connection to project directory.
 * **savereg** /home/username/Desktop/test1  
   Save all registers to other directory.
+
+<a name="script-operation-command"></a>
+
+### Script operation command
+
+* **loadscr** /home/username/Desktop/dt510
+  Load dt510 scriptfile other directory.
+* **run** -s
+  Run loaded script step-by-step.

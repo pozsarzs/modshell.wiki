@@ -209,3 +209,14 @@ in the program directory).
   Save settings of device, protocol and connection to four typed files.
 * **savereg** _PATH\_AND\_FILENAME_  
   Save all registers to four typed files.
+
+<a name="script-operation-command"></a>
+
+### Script operation command
+
+* **list**
+  List loaded script.
+* **loadscr** _[$]PATH_AND_FILENAME_
+  Load settings of device, protocol and connection from own format files.
+* **run** _[-s]_
+  Run loaded script. '-s' parameter means step-by-step program execution.

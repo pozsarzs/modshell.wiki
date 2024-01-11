@@ -17,8 +17,8 @@
   Wait for 5 sec.
 * **pause** $time
   Wait for value of the $time sec.
-* **print** $a  
-  Print value of the $a variable.
+* **print** $a -n  
+  Print value of the $a variable without new line.
 * **print** "Hello&nbsp;world!"  
   Print 'Hello world!' message.
 * **var** A 12  

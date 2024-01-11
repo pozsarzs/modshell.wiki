@@ -30,13 +30,16 @@ Notes:
   Show description or usage of the builtin commands.
 * **pause** [_[$]TIME_]
   Wait for a keystroke or specified time.
-* **print** _dinp_|_coil_|_ireg_|_hreg_ _[$]ADDRESS_ [_[$]COUNT_]  
+* **print** _dinp_|_coil_|_ireg_|_hreg_ _[$]ADDRESS_ [_[$]COUNT_] _[-n]_  
   Print content of the one or more registers. Register start _ADDRESS_ and
-  the _COUNT_ must be between 1-9999.
-* **print** _$VARIABLE_  
-  Print value of the _$VARIABLE_.
-* **print** "_message_"  
-  Print a single line message.
+  the _COUNT_ must be between 1-9999. The -n parameter does not raise a line
+  and the cursor does not return to the beginning of the line.
+* **print** _$VARIABLE_  _[-n]_  
+  Print value of the _$VARIABLE_. The -n parameter does not raise a line
+  and the cursor does not return to the beginning of the line.
+* **print** "_message_" _[-n]_  
+  Print a single line message. The -n parameter does not raise a line
+  and the cursor does not return to the beginning of the line.
 * **var**  
   Print all defined variables with their values.
 * **var** _VARIABLE_ [_[$]VALUE_]  

@@ -55,6 +55,8 @@
   Convert 45236 in binary to hex (result: B0B4).
 * **conv** hex dec $I  
   Convert value of the $I in hexadecimal to decimal.
+* **round** $result 12.01023 2
+  Round 12.01023 to decimal places, and the result (12.01) is placed in $result.
 * **subs** $result 12 13  
   Substract 13 from 12, and the result is placed in $result.
 

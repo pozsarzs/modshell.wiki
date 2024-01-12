@@ -79,10 +79,9 @@ Notes:
 
 ### Mathematical commands
 
-**add** _$TARGET_ _[$]VALUE1_ _[$]VALUE2_
-Adds the two values or variables (_[$]VALUE1_ _[$]VALUE2_)
-and the result is placed in _$TARGET_.
-
+* **add** _$TARGET_ _[$]VALUE1_ _[$]VALUE2_
+  Adds the two values or variables (_[$]VALUE1_ _[$]VALUE2_)
+  and the result is placed in _$TARGET_.
 * **conv** _bin_|_dec_|_hex_|_oct_ _bin_|_dec_|_hex_|_oct_ _[$]VALUE_  
   convert numbers between binary, decimal, hexadecimal and octal numeral system.
   _VALUE_ must be between 0 and 65535
@@ -92,6 +91,9 @@ and the result is placed in _$TARGET_.
 * **mul** _$TARGET_ _[$]VALUE1_ _[$]VALUE2_  
   Multiply the two two values or variables (_[$]VALUE1_ _[$]VALUE2_)
   and the result is placed in _$TARGET_.
+* **round** _$TARGET_ _[$]VALUE_ _[$]DECPLACES_
+  Round value or variable (_[$]VALUE)_ to _[$]DECPLACES_
+  decimal places and the result is placed in _$TARGET_.
 * **sub** _$TARGET_ _[$]VALUE1_ _[$]VALUE2_  
   Substract _[$]VALUE2_ from _[$]VALUE1_ and the result
   is placed in _$TARGET_.

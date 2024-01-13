@@ -38,6 +38,8 @@ The command line history can be exported to a text file and provides it with the
 appropriate 'shebang' for all operating system. You can easily create a script
 from this raw file.
 
+The script on the disc can be loaded into the already running program and started manually.
+
 Device, protocol and connection settings can be saved and loaded in their own
 format. During saving, three typed files are created, with the following
 extensions: DDT, PDT, CDT.

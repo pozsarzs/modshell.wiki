@@ -50,7 +50,8 @@ All register values can be saved and loaded in their own format. During saving,
 two typed files are created, with the following extensions: BDT, WDT.
 
 One or more same type registers can be exported to file. During saving, one text
-file is created, with CSV, INI or XML extension.
+file is created, with CSV, INI or XML extension. The program can only import from
+INI and XML format files.
 
 The program has a simple serial console whose traffic is logged in the project
 directory as console.log.

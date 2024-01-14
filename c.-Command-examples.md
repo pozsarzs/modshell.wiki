@@ -1,5 +1,6 @@
-### General commands
+<a name="general-commands"></a>
 
+### General commands
 
 * **echo*
   Query local echo status.
@@ -30,7 +31,6 @@
 
 ### Logical commands
 
-
 * **and** $result 1234 1345  
   Performs AND operation with 1234 and 1345, and the
   result is placed in $result.
@@ -44,10 +44,9 @@
   Shifts bits of the $source to the left by position
   $shift and the result is placed in $result.
 
-<a name="mathematical-commands"></a>
+<a name="arithmetical-commands"></a>
 
-### Mathematical commands
-
+### Arithmetical commands
 
 * **add** $result 12 13  
   Adds 12 and 13, and the result is placed in $result.
@@ -63,7 +62,6 @@
 <a name="configuration-commands"></a>
 
 ### Configuration commands
-
 
 * **get** dev2  
   Get configuration of a device #2.
@@ -95,7 +93,6 @@
 
 ### Data handler commands
 
-
 * **dump**  
   Start dump with requesting register type and start address.
 * **dump** hreg 1121  
@@ -125,7 +122,6 @@
 
 ### Communication commands
 
-
 * **read** con0 hreg 100 15  
   Read remote holding registers of the connection #0 from address 100 to 115.
 * **read** con0 hreg $a 15  
@@ -153,10 +149,9 @@
 * **serwrite** dev0 "$message"
   Write string from $message variable to dev0 device.
 
-<a name="file-operation-command"></a>
+<a name="file-operation-commands"></a>
 
-### File operation command
-
+### File operation commands
 
 * **exphis** script  
   Export command line history to project directory.
@@ -175,11 +170,24 @@
 * **savereg** /home/username/Desktop/test1  
   Save all registers to other directory.
 
-<a name="script-operation-command"></a>
+<a name="script-operation-commands"></a>
 
-### Script operation command
+### Script operation commands
 
 * **loadscr** /home/username/Desktop/dt510  
   Load dt510 scriptfile other directory.
 * **run** -s  
   Run loaded script step-by-step.
+
+<a name="string-handler-commands"></a>
+
+### String handler commands
+
+* **chr** $ch $b
+  Convert byte type value in $b to character and the result is placed in $ch.
+* **length** $length "abcdef"
+  Put length of the specified string to $length variable.
+* **stritem** $char $name 5
+  Put 5th element of the $name string to $char variable.
+* **upcase** $target $title
+  Convert string in title to uppercase and the result is placed in $target.

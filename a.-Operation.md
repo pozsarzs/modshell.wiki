@@ -8,15 +8,17 @@ interpreter). The program provides help on the commands that can be used, and
 offers possible values when the parameters are entered incorrectly. The issued
 commands are placed in history, which can be browsed with the up/down arrow keys.
 
+<a name="operating-principle"></a>
+
 ### Operating principle
 
 It must be defined the I/O devices, then the protocols and the connections.
 There can be eight of each. The data traffic takes place between the preset
 connections. In all cases, the data is sent to or read from the internal buffer.
 The size of the buffer is suitable for storing 2*9999 logical and word values of
-the same size. Sixty-four variables can be created in the program, to which we
-can assign a value of any type (eg.: message, boolean or integer register
-value, etc.) Variables can be used to perform logical and basic mathematical
+the same size. One hundred and twenty-eight variables can be created in the program, to which we
+can assign a value of any type (eg.: string, boolean or integer register
+value, real number, etc.) Variables can be used to perform logical and arithmetical
 operations, and can be used to pass values to commands.
 
 <a name="projects"></a>
@@ -55,3 +57,10 @@ directory as console.log.
 
 On exit, the command line history, echo mode and colors are preserved.
 
+<a name="serial-connection"></a>
+
+### Serial connection
+
+The program also provides the possibility to send and receive raw data
+via a serial port, and also includes a very simple serial console. The
+display of sent and received data can be turned off or raw text and hexadecimal viewing can be selected.

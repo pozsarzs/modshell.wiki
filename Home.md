@@ -16,9 +16,11 @@ environments. In addition, the documentation and other files are
 checked for possible typos and errors.
 
 **v0.1:**
+
 Modbus/RTU support will be added after the test has been successfully
 completed and the errors have been corrected.
 
 **v0.2:**
+
 In this release, Modbus/TCP will be available and other planned features
 will be built in (eg.: transparent servers, new commands, constants, etc.).

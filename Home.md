@@ -7,8 +7,8 @@ operating systems.
 
 **v0.1-alpha1:**
 
-The soon-to-be-published 0.1-alpha1 release is not yet suitable for work,
-although it is functional, but it can only communicate via Modbus/ASCII.
+The 0.1-alpha1 release is not yet suitable for work, although it is functional,
+but it can only communicate via Modbus/ASCII.
 
 The purpose of this release is to test the program's construction,
 operation, packaging, and package installation in all supported

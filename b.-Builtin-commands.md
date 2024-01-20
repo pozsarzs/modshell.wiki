@@ -258,16 +258,16 @@ in the program directory).
 
 ### String handler commands
 
-* **chr** _$TARGET_ _[$]VALUE_
+* **chr** _$TARGET_ _[$]VALUE_  
   Converts byte value (_[$]VALUE_) to char value and the result is  placed  in
   $TARGET.
-* **length** _$TARGET_ _[$]VALUE_
+* **length** _$TARGET_ _[$]VALUE_  
   Puts length of the string (_[$]VALUE_) to _$TARGET_.
-* **lowcase** _$TARGET_ _[$]VALUE_
+* **lowcase** _$TARGET_ _[$]VALUE_  
   Converts  string (_[$]VALUE_) to lowercase and the result is placed in _$TARGET_.
-* **ord** _$TARGET_ _[$]VALUE_
+* **ord** _$TARGET_ _[$]VALUE_  
   Converts char value (_[$]VALUE_) to byte value and the result is  placed  in _$TARGET_.
-* **stritem** _$TARGET_ _[$]VALUE1_ _[$]VALUE2_
+* **stritem** _$TARGET_ _[$]VALUE1_ _[$]VALUE2_  
   Puts specified (_[$]VALUE2_) element of the string (_[$]VALUE1_) to _$TARGET_.
-* **upcase** _$TARGET_ _[$]VALUE_
+* **upcase** _$TARGET_ _[$]VALUE_  
   Converts  string (_[$]VALUE_) to uppercase and the result is placed in _$TARGET_.

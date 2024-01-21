@@ -1,13 +1,13 @@
 The source package contains files for building the following types of packages:
 
 **DOS:**
+* EXE binary package
 * ZIP binary package
 * ZIP binary package for FreeDOS
 
 **FreeBSD:**
 * BIN installer
 * ZIP portable package
-* SHAR port
 * TXZ binary package
 
 **Linux: **
@@ -21,4 +21,3 @@ The source package contains files for building the following types of packages:
 * ZIP portable package
 * EXE installer
 * MSI package
-

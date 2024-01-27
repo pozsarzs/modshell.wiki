@@ -3,82 +3,6 @@ Notes:
   - remote register: register of the connected device;
   - The '$' sign indicates a variable not a direct value.
 
-<a name="general-commands"></a>
-
-### General commands
-
-* **cls**  
-  Clears screen.
-* **color** _FOREGROUND_ _BACKGROUND_  _RXDTEXT_ _TXDTEXT_
-  Sets foreground and background color in full screen mode.
-
-  _Colors:_  
-    `0: black  4: red         8: darkgray    12: lightred`  
-    `1: blue   5: magenta:    9: lightblue   13: lightmagenta`  
-    `2: green  6: brown      10: lightgreen  14: yellow`  
-    `3: cyan   7: lightgray  11: lightcyan   15: white`  
-
-* **date**  
-  Shows system date and time.
-* **echo** [_off_|_on_|_hex_]
-  Queries local echo status or enable/disable it for serial connections.
-  Hex means the hexadecimal representation of the bytes.
-* **exit**  
-  Exits from program.
-* **help**  
-  Shows description or usage of the builtin commands.
-* **pause** [_[$]TIME_]
-  Waits for a keystroke or specified time.
-* **print** _dinp_|_coil_|_ireg_|_hreg_ _[$]ADDRESS_ [_[$]COUNT_] _[-n]_  
-  Prints content of the one or more registers. Register start _ADDRESS_ and
-  the _COUNT_ must be between 1-9999. The -n parameter does not raise a line
-  and the cursor does not return to the beginning of the line.
-* **print** _$VARIABLE_  _[-n]_  
-  Prints value of the _$VARIABLE_. The -n parameter does not raise a line
-  and the cursor does not return to the beginning of the line.
-* **print** "_message_" _[-n]_  
-  Prints a single line message. The -n parameter does not raise a line
-  and the cursor does not return to the beginning of the line.
-* **var**  
-  Prints all defined variables with their values.
-* **var** _VARIABLE_ [_[$]VALUE_]  
-  Defines new variable (\fVARIABLE) and assign value (_VALUE_).
-  Use a backslash before a space.
-* **ver**  
-  Shows version and build information of this program.
-
-<a name="logical-commands"></a>
-
-### Logical commands
-
-* **and** _$TARGET_ _[$]VALUE1_ _[$]VALUE2_  
-  Performs the AND operation between the two values or variables
-  (_[$]VALUE1_ _[$]VALUE2_) and the result is placed in
-  _$TARGET_.
-* **or** _$TARGET_ _[$]VALUE1_ _[$]VALUE2_  
-  Performs the OR operation between the two values or variables
-  (_[$]VALUE1_ _[$]VALUE2_) and the result is placed in
-  _$TARGET_.
-* **not** _$TARGET_ _[$]VALUE_  
-  Performs the NOT operation on value or variable (_[$]VALUE_)
-  and the result is placed in _$TARGET_.
-* **roll** _$TARGET_ _[$]VALUE1_ _[$]VALUE2_
-  Rolls bits of the [$]VALUE1 to the left by position [$]VALUE2 and the
-  result is placed in $TARGET.
-* **rols** _$TARGET_ _[$]VALUE1_ _[$]VALUE2_
-  Rolls bits of the [$]VALUE1 to the right by position [$]VALUE2 and the
-  result is placed in $TARGET.
-* **shl** _$TARGET_ _[$]VALUE1_ _[$]VALUE2_  
-  Shifts bits of the _[$]VALUE1_ to the left by position
-  _[$]VALUE2_ and the result is placed in _$TARGET_.
-* **shr** _$TARGET_ _[$]VALUE1_ _[$]VALUE2_  
-  Shifts bits of the _[$]VALUE1_ to the right by position
-  _[$]VALUE2_ and the result is placed in _$TARGET_.
-* **xor** _$TARGET_ _[$]VALUE1_ _[$]VALUE2_  
-  Performs the XOR operation between the two values or variables
-  (_[$]VALUE1_ _[$]VALUE2_) and the result is placed in
-  _$TARGET_.
-
 <a name="arithmetical-commands"></a>
 
 ### Arithmetical commands
@@ -86,6 +10,8 @@ Notes:
 * **add** _$TARGET_ _[$]VALUE1_ _[$]VALUE2_
   Adds the two values or variables (_[$]VALUE1_ _[$]VALUE2_)
   and the result is placed in _$TARGET_.
+* **avg** _$TARGET_ _[$]VALUE1_ _[$]VALUE2_ _[[$]VALUE3...6]_
+  Calculates average of 2-5 numbers and the result is placed in _$TARGET_.
 * **conv** _bin_|_dec_|_hex_|_oct_ _bin_|_dec_|_hex_|_oct_ _[$]VALUE_  
   convert numbers between binary, decimal, hexadecimal and octal numeral system.
   _VALUE_ must be between 0 and 65535
@@ -115,11 +41,17 @@ Notes:
   Calculates  multiplicative inverse of _[$]VALUE_ and the result is placed in _$TARGET_.
 * **odd** _$TARGET_ _[$]VALUE_
   Decides whether the integer _[$]VALUE_ is even or odd.
+* **pow** _$TARGET_ _[$]BASE_ _[$]EXPONENT_
+  Calculates _[$]EXPONENT_ exponentiation of the _[$]BASE_ and the result is placed in _$TARGET_.
+* **pow2** _$TARGET_ _[$]EXPONENT_
+  Calculates _[$]EXPONENT_ exponentiation of two and the result is placed in _$TARGET_.
+* **prop** _$TARGET_ _[$]MIN_ _[$]MAX_ _[$]ZERO_ _[$]SPAN_ _[$]VALUE_
+  Propotional value calculation (for example: 4-20 mA current loop and measured value).
+* **rnd** _$TARGET_ _[$]VALUE_
+  Makes random integer number between 0 and _[$]VALUE_ and the result is placed in _$TARGET_.
 * **round** _$TARGET_ _[$]VALUE_ _[$]DECPLACES_
   Round value or variable (_[$]VALUE)_ to _[$]DECPLACES_
   decimal places and the result is placed in _$TARGET_.
-* **rnd** _$TARGET_ _[$]VALUE_
-  Makes random integer number between 0 and _[$]VALUE_ and the result is placed in _$TARGET_.
 * **sin** _$TARGET_ _[$]VALUE_
   Calculates sine of _[$]VALUE_ and the result is placed in _$TARGET_.
 * **sqr** _$TARGET_ _[$]VALUE_
@@ -130,6 +62,43 @@ Notes:
   Substract _[$]VALUE2_ from _[$]VALUE1_ and the result is placed in _$TARGET_.
 * **tan** _$TARGET_ _[$]VALUE_
   Calculates tangent of _[$]VALUE_ and the result is placed in _$TARGET_.
+
+<a name="communication-commands"></a>
+
+### Communication commands
+
+* **copy** _con?_ _dinp_|_coil_ _con?_ _coil?_ _[$]ADDRESS_ [_[$]COUNT_]  
+  Copies logical data between connections (_con?_). Number of connection
+  (_con?_) must be between 0-7, register start _ADDRESS_ and the
+  _COUNT_ must be between 1-9999.
+* **copy** _con?_ _ireg_|_hreg_ _con?_ _hreg?_ _[$]ADDRESS_ [_[$]COUNT_]  
+  Copies numeral data between connections (_con?_). Number of connection
+  (_con?_) must be between 0-7, register start _ADDRESS_ and the
+  _COUNT_ must be between 1-9999.
+* **mbgw** _con?_ _con?_
+  Start internal Modbus slave/server for remote access own registers.
+* **mbsrv** _con?_
+  Start  internal  Modbus gateway for access other remote device's registers
+  with different communication and/or protocol.
+* **read** _con?_ _dinp_|_coil_|_ireg_|_hreg_ _[$]ADDRESS_ [\f[$]ICOUNT]  
+  Reads one or more remote registers. Number of connection (_con?_)
+  must be between 0-7, register start _ADDRESS_ and the _COUNT_ must be
+  between 1-9999.
+* **sercons** [_dev?_]
+  Opens a simple serial console. Data traffic is logged to the project directory
+  named _console.log_. Number of device (_dev?_) must be between 0-7.
+* **serread** [_dev?_] [_$TARGET_]
+  Reads string from serial device to variable _$TARGET_ or write screen.
+  Number of device (_dev?_) must be between 0-7.
+* **serwrite** [_dev?_] _$MESSAGE_
+  Writes string to serial device from _$MESSAGE_.
+  Number of device (\fIdev?\fP) must be between 0-7.
+* **serwrite** [_dev?_] _"MESSAGE"_
+  Writes "MESSAGE" to serial device. Number of device (_dev?_) must be between 0-7.
+* **write** _con?_ _coil_|_hreg_ _[$]ADDRESS_ [_[$]COUNT_]  
+  Writes data to one or more remote registers. Number of connection
+  (_con?_) must be between 0-7, register start address and the count must be
+  between 1-9999.
 
 <a name="configuration-commands"></a>
 
@@ -165,58 +134,6 @@ Notes:
   Sets the project name. The name cannot contain spaces or special characters.
   The project directory will also be created with this name.
 
-<a name="data-handler-commands"></a>
-
-### Data handler commands
-
-* **dump** [_[dinp|coil|ireg|hreg] ADDRESS_]  
-  Dumps one page register content from _ADDRESS_ in binary/hexadecimal format
-  to a table.
-* **let** _dinp_|_coil_|_ireg_|_hreg_ _[$]ADDRESS_ _[$]VALUE_  
-  Sets value of a register. Register start address must be between 1-9999.
-  If register type is discrete input (_dinp_) and coil
-  (_coil_), _VALUE_ must be 0/1, l/h or false/true. If it is input register
-  (_ireg_) or holding register (_hreg_), _VALUE_ must be 0-65535.
-* **let** _$VARIABLE_ _[$]VALUE_  
-  Sets value of a variable _$VARIABLE_ to value _[$]VALUE_.
-* **let** _$VARIABLE_ _dinp_|_coil_|_ireg_|_hreg_ _[$]ADDRESS_  
-  Set value of a variable _$VARIABLE_ from register content. Register start address
-  and must be between 1-9999, If register type is discrete input (_dinp_) and coil
-  (_coil_), value will be 0/1, if it is input register
-  (_ireg_) or holding register (_hreg_), value of the variable will be 0-65535.
-
-<a name="communication-commands"></a>
-
-### Communication commands
-
-* **copy** _con?_ _dinp_|_coil_ _con?_ _coil?_ _[$]ADDRESS_ [_[$]COUNT_]  
-  Copies logical data between connections (_con?_). Number of connection
-  (_con?_) must be between 0-7, register start _ADDRESS_ and the
-  _COUNT_ must be between 1-9999.
-* **copy** _con?_ _ireg_|_hreg_ _con?_ _hreg?_ _[$]ADDRESS_ [_[$]COUNT_]  
-  Copies numeral data between connections (_con?_). Number of connection
-  (_con?_) must be between 0-7, register start _ADDRESS_ and the
-  _COUNT_ must be between 1-9999.
-* **read** _con?_ _dinp_|_coil_|_ireg_|_hreg_ _[$]ADDRESS_ [\f[$]ICOUNT]  
-  Reads one or more remote registers. Number of connection (_con?_)
-  must be between 0-7, register start _ADDRESS_ and the _COUNT_ must be
-  between 1-9999.
-* **sercons** [_dev?_]
-  Opens a simple serial console. Data traffic is logged to the project directory
-  named _console.log_. Number of device (_dev?_) must be between 0-7.
-* **serread** [_dev?_] [_$TARGET_]
-  Reads string from serial device to variable _$TARGET_ or write screen.
-  Number of device (_dev?_) must be between 0-7.
-* **serwrite** [_dev?_] _$MESSAGE_
-  Writes string to serial device from _$MESSAGE_.
-  Number of device (\fIdev?\fP) must be between 0-7.
-* **serwrite** [_dev?_] _"MESSAGE"_
-  Writes "MESSAGE" to serial device. Number of device (_dev?_) must be between 0-7.
-* **write** _con?_ _coil_|_hreg_ _[$]ADDRESS_ [_[$]COUNT_]  
-  Writes data to one or more remote registers. Number of connection
-  (_con?_) must be between 0-7, register start address and the count must be
-  between 1-9999.
-
 <a name="file-operation-commands"></a>
 
 ### File operation commands
@@ -243,6 +160,123 @@ in the program directory).
 * **savereg** _PATH\_AND\_FILENAME_  
   Saves all registers to four typed files.
 
+<a name="general-commands"></a>
+
+### General commands
+
+* **ascii** _[dec|hex]_
+  Shows ASCII table (0-127 characters) with decimal or hexadecimal numbers.
+* **beep**
+  Make a beep.
+* **cls**  
+  Clears screen.
+* **color** _[$]FOREGROUND_ _[$]BACKGROUND_  _[$]RXDTEXT_ _[$]TXDTEXT_ _[$]VARMON_
+  Sets foreground and background color in full screen mode.
+
+  _Colors:_  
+    `0: black  4: red         8: darkgray    12: lightred`  
+    `1: blue   5: magenta:    9: lightblue   13: lightmagenta`  
+    `2: green  6: brown      10: lightgreen  14: yellow`  
+    `3: cyan   7: lightgray  11: lightcyan   15: white`  
+
+* **const** _CONSTANT_ _[[$]VALUE]_
+  Defines new constant (_CONSTANT_) and assign value (_VALUE_). Use a backslash
+  before a space.
+* **date**  
+  Shows system date and time.
+* **echo** [_off_|_on_|_hex_]
+  Queries local echo status or enable/disable it for serial connections.
+  Hex means the hexadecimal representation of the bytes.
+* **exit**  
+  Exits from program.
+* **goto** _LABEL_
+  Jumps to specified label (only in script).
+* **for** _$VARIABLE_ _[$]VALUE1_ **to** _[$]VALUE2_ **do** _COMMAND_
+  Loop iteration. Increments _$VARIABLE_ from _[$]VALUE1_ to  _[$]VALUE2_ and does _COMMAND_.
+* **help** _[[$]COMMAND]_
+  Shows description or usage of the builtin commands.
+* **if** _[$]VALUE1_ _RELATIONAL_SIGN_ _[$]VALUE2_ **then** _COMMAND_
+  Selection statement. _RELATIONAL__SIGN_: < <= = >= >.
+* **label** _LABEL_
+  Define label (only in script).
+* **pause** [_[$]TIME_]
+  Waits for a keystroke or specified time.
+* **print** _dinp_|_coil_|_ireg_|_hreg_ _[$]ADDRESS_ [_[$]COUNT_] _[-n]_  
+  Prints content of the one or more registers. Register start _ADDRESS_ and
+  the _COUNT_ must be between 1-9999. The -n parameter does not raise a line
+  and the cursor does not return to the beginning of the line.
+* **print** _$VARIABLE_  _[-n]_  
+  Prints value of the _$VARIABLE_. The -n parameter does not raise a line
+  and the cursor does not return to the beginning of the line.
+* **print** "_message_" _[-n]_  
+  Prints a single line message. The -n parameter does not raise a line
+  and the cursor does not return to the beginning of the line.
+* **var**  
+  Prints all defined variables with their values.
+* **var** _VARIABLE_ [_[$]VALUE_]  
+  Defines new variable (_VARIABLE_) and assign value (_VALUE_).
+  Use a backslash before a space.
+* **varmon** _off_|_on_
+  Enable/disable variable monitor.
+* **varmon** _$VARIABLE_ _off_|_on_
+  Enable/disable monitoring of the specified variable.
+* **ver**  
+  Shows version and build information of this program.
+
+<a name="logical-commands"></a>
+
+### Logical commands
+
+* **and** _$TARGET_ _[$]VALUE1_ _[$]VALUE2_  
+  Performs the AND operation between the two values or variables
+  (_[$]VALUE1_ _[$]VALUE2_) and the result is placed in
+  _$TARGET_.
+* **bit** _$TARGET_ _[$]VALUE1_ _[$]VALUE2_
+  Returns with the specified bit _[$]VALUE2_ of the _[$]VALUE1_.
+* **not** _$TARGET_ _[$]VALUE_  
+  Performs the NOT operation on value or variable (_[$]VALUE_)
+  and the result is placed in _$TARGET_.
+* **or** _$TARGET_ _[$]VALUE1_ _[$]VALUE2_  
+  Performs the OR operation between the two values or variables
+  (_[$]VALUE1_ _[$]VALUE2_) and the result is placed in
+  _$TARGET_.
+* **roll** _$TARGET_ _[$]VALUE1_ _[$]VALUE2_
+  Rolls bits of the [$]VALUE1 to the left by position [$]VALUE2 and the
+  result is placed in $TARGET.
+* **rols** _$TARGET_ _[$]VALUE1_ _[$]VALUE2_
+  Rolls bits of the [$]VALUE1 to the right by position [$]VALUE2 and the
+  result is placed in $TARGET.
+* **shl** _$TARGET_ _[$]VALUE1_ _[$]VALUE2_  
+  Shifts bits of the _[$]VALUE1_ to the left by position
+  _[$]VALUE2_ and the result is placed in _$TARGET_.
+* **shr** _$TARGET_ _[$]VALUE1_ _[$]VALUE2_  
+  Shifts bits of the _[$]VALUE1_ to the right by position
+  _[$]VALUE2_ and the result is placed in _$TARGET_.
+* **xor** _$TARGET_ _[$]VALUE1_ _[$]VALUE2_  
+  Performs the XOR operation between the two values or variables
+  (_[$]VALUE1_ _[$]VALUE2_) and the result is placed in
+  _$TARGET_.
+
+<a name="register-handler-commands"></a>
+
+### Register handler commands
+
+* **dump** [_[dinp|coil|ireg|hreg] ADDRESS_]  
+  Dumps one page register content from _ADDRESS_ in binary/hexadecimal format
+  to a table.
+* **let** _dinp_|_coil_|_ireg_|_hreg_ _[$]ADDRESS_ _[$]VALUE_  
+  Sets value of a register. Register start address must be between 1-9999.
+  If register type is discrete input (_dinp_) and coil
+  (_coil_), _VALUE_ must be 0/1, l/h or false/true. If it is input register
+  (_ireg_) or holding register (_hreg_), _VALUE_ must be 0-65535.
+* **let** _$VARIABLE_ _[$]VALUE_  
+  Sets value of a variable _$VARIABLE_ to value _[$]VALUE_.
+* **let** _$VARIABLE_ _dinp_|_coil_|_ireg_|_hreg_ _[$]ADDRESS_  
+  Set value of a variable _$VARIABLE_ from register content. Register start address
+  and must be between 1-9999, If register type is discrete input (_dinp_) and coil
+  (_coil_), value will be 0/1, if it is input register
+  (_ireg_) or holding register (_hreg_), value of the variable will be 0-65535.
+
 <a name="script-operation-commands"></a>
 
 ### Script operation commands
@@ -259,15 +293,28 @@ in the program directory).
 ### String handler commands
 
 * **chr** _$TARGET_ _[$]VALUE_  
-  Converts byte value (_[$]VALUE_) to char value and the result is  placed  in
-  $TARGET.
+  Converts byte value (_[$]VALUE_) to char value and the result is  placed  in _$TARGET_.
+* **concat** _$TARGET_ _[$]VALUE1_ _[$]VALUE2_
+  Concatenates two string and the result is placed in _$TARGET_.
 * **length** _$TARGET_ _[$]VALUE_  
   Puts length of the string (_[$]VALUE_) to _$TARGET_.
 * **lowcase** _$TARGET_ _[$]VALUE_  
   Converts  string (_[$]VALUE_) to lowercase and the result is placed in _$TARGET_.
+* **mklrc** _$TARGET_ _[$]STRING_
+  Make LRC of the _[$]STRING_
+* **mkcrc** _$TARGET_ _[$]STRING_
+  Make CRC of the _[$]STRING_
 * **ord** _$TARGET_ _[$]VALUE_  
   Converts char value (_[$]VALUE_) to byte value and the result is  placed  in _$TARGET_.
+* **strdel** _$TARGET_ _[$]PLACE_ _[$]COUNT_
+  Delete specified element(s) (_[$]PLACE_ _[$]COUNT_) of the _$TARGET_ variable.
+* **strfind** _$TARGET_ _[$]VALUE_
+  Delete specified element (_[$]VALUE_) in the _$TARGET_ variable.
+* **strins** _$TARGET_ _[$]PLACE_ _[$]VALUE_
+  Insert specified element (_[$]VALUE_) into the _$TARGET_ variable.
 * **stritem** _$TARGET_ _[$]VALUE1_ _[$]VALUE2_  
   Puts specified (_[$]VALUE2_) element of the string (_[$]VALUE1_) to _$TARGET_.
+* **strrepl** _$TARGET_ _[$]OLD_ _[$]NEW_
+  Replace specified element (_[$]OLD_) to _[$]NEW_ in the _$TARGET_ variable.
 * **upcase** _$TARGET_ _[$]VALUE_  
   Converts  string (_[$]VALUE_) to uppercase and the result is placed in _$TARGET_.

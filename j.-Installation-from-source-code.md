@@ -1,7 +1,7 @@
-FreePascal compiler is required to compile the program. On DOS and Windows
-operating systems, FreePascal's BIN directory contains the compiler and
-additional necessary utilities (make, rstconv), so this directory must be
-included in the PATH.
+FreePascal compiler is required to compile the program. On DOS and
+Windows operating systems, FreePascal's BIN directory contains the
+compiler and additional necessary utilities (make, rstconv), so this
+directory must be included in the PATH.
 
 ### On Unix-like systems
 

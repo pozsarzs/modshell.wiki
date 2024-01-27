@@ -1,13 +1,14 @@
 * **modshell.ini**  
-  General configuration file in user's directory on Windows or Unix-like system
-  or in the settings folder of the program on DOS.
+  General configuration file in user's directory on Windows or Unix-like
+  system or in the settings folder of the program on DOS.
 * **console.log**
   Serial console traffic.
 * **scriptfiles[.bat]**  
-  The script file is used for batch execution of ModShell commands. The commands
-  must be entered in the same form as if we were working in the built-in command
-  line. If the first valuable character (not a space or tab) of a line is a hash,
-  then that line is not interpreted. You can find examples in the documents library.
+  The script file is used for batch execution of ModShell commands. The
+  commands must be entered in the same form as if we were working in the
+  built-in command line. If the first valuable character (not a space or
+  tab) of a line is a hash, then that line is not interpreted. You can
+  find examples in the documents library.
 
   A simple example on Unix-like OS:
 
@@ -64,7 +65,8 @@
   `     end;`  
 
 * ***.CDT**  
-  Saved connection setting in typed file with seven TConnection type values.
+  Saved connection setting in typed file with seven TConnection type
+  values.
 
   `type TConnection = record`  
   `       valid: boolean;        // settings validity: false|true`  
@@ -73,12 +75,13 @@
   `     end;`
 
 * ***.BDT**  
-  Saved boolean type register values in typed file with 2x9999 boolean values.
+  Saved boolean type register values in typed file with 2x9999 boolean
+  values.
 * ***.WDT**  
   Saved word type register values in typed file with 2x9999 word values.
 * ***.CSV**  
-  Exported boolean or word type register values in CSV text file. Cannot be imported.
-  Internal structure:
+  Exported boolean or word type register values in CSV text file. Cannot
+  be imported. Internal structure:
 
   `dinp,1,0`  
   `    ...`  

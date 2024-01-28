@@ -2,6 +2,7 @@ Notes:
   - register: local buffer register;
   - remote register: register of the connected device;
   - The '$' sign indicates a variable not a direct value.
+  - The exit value of the commands is in the '$?' constant.
 
 <a name="arithmetical-commands"></a>
 

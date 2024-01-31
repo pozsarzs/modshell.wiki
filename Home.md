@@ -5,12 +5,18 @@ Unix-like operating systems.
 
 ### Releases
 
-**v0.1-alpha1:**
+The next release will be **0.1-alpha2** with the following changes:
+- Bug fixes,
+- Modbus/ASCII and Modbus/RTU communication,
+- handling of constants,
+- two predefined constants and
+- 23 new command (total: 89).
 
-The 0.1-alpha1 release is not yet suitable for work, although it is
-functional, but it can only communicate via Modbus/ASCII.
-
-The purpose of this release is to test the program's construction,
-operation, packaging, and package installation in all supported
-environments. In addition, the documentation and other files are checked
-for possible typos and errors.
+**v0.1-alpha1:**  
+This test release is not yet suitable for work, although it is functional, but
+it can only communicate via Modbus/ASCII.
+ 
+The purpose of this release is to test the program's construction, operation,
+packaging, and package installation in all supported environments. In
+addition, the documentation and other files are checked for possible typos and
+errors.

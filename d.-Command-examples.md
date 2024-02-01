@@ -76,7 +76,8 @@
 <a name="file-operation-commands"></a>
 
 ### File operation commands
-
+* **applog** $LOGFILE "Measured\ values\ is\ $$1\ V\ and\ $$2\ A." 1 $vl2 $il2
+  Adds _2024.2.1. 17:20:36 MESSAGE Measured values is 243 V and 66 A._ line to logfile.
 * **exphis** script  
   Export command line history to project directory.
 * **expreg** discrete_inputs.csv dinp 100 15  
@@ -98,11 +99,15 @@
 
 ### General commands
 
-* **echo*
+* **cron** 2 15 * * *
+  Run the loaded script at the 15th minute of every hour on every day of the week.
+* **cron** 2 -d
+  Disable 2nd record of the crontable.
+* **echo**
   Query local echo status.
-* **echo* on
+* **echo** on
   Enable local echo it for serial connections.
-* **echo* hex
+* **echo** hex
   Enable local echo with hexadecimal representation of the bytes.
 * **help**  
   Show short description of the useable commands.

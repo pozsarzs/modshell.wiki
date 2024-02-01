@@ -143,6 +143,14 @@ The specified parameter does not contain a path, the file will be saved in the
 project directory in the user's home directory (on DOS, in project directory
 in the program directory).
 
+* **applog** _[$]LOGFILE_ _$TEXT_ _[$]LEVEL_ _[[$]VALUE1]_ ... _[[$]VALUE4]_
+  Appends a record to _$LOGFILE_. The record contains timestamp, message level and the
+  text. The level can be 0-4: NOTE, MESSAGE, WARNING, ERROR, DEBUG. The text contains
+  the level can contain $$1-$4 variables, these can be specified on the command line.
+* **applog** _[$]LOGFILE_ _"TEXT\ $$1\ TEXT"_ _[$]LEVEL_ _[[$]VALUE1]_
+  Appends a record to _$LOGFILE_. The record contains timestamp, message level and the
+  text. The level can be 0-4: NOTE, MESSAGE, WARNING, ERROR, DEBUG. The text contains
+  the level can contain $$1-$4 variables, these can be specified on the command line.
 * **exphis** _PATH\_AND\_FILENAME_  
   Exports command line history to a text file.
 * **expreg** _PATH\_AND\_FILENAME_ _dinp_|_coil_|_ireg_|_hreg_ _ADDRESS_ [_COUNT_]  
@@ -183,6 +191,10 @@ in the program directory).
 * **const** _CONSTANT_ _[[$]VALUE]_
   Defines new constant (_CONSTANT_) and assign value (_VALUE_). Use a backslash
   before a space.
+* **cron** _rec__num_ _minute_ _hour_ _dayofweek_
+  Adds new record to crontable. _rec__num_ may be 1-8.
+* **cron** _rec__num_ [_-e_|_-d_|_-r_]
+  Shows, enable, disable or removes record of the crontable. _rec__num_ may be 1-8.
 * **date**  
   Shows system date and time.
 * **echo** [_off_|_on_|_hex_]

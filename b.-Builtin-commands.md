@@ -191,10 +191,10 @@ in the program directory).
 * **const** _CONSTANT_ _[[$]VALUE]_
   Defines new constant (_CONSTANT_) and assign value (_VALUE_). Use a backslash
   before a space.
-* **cron** _rec__num_ _minute_ _hour_ _dayofweek_
-  Adds new record to crontable. _rec__num_ may be 1-8.
-* **cron** _rec__num_ [_-e_|_-d_|_-r_]
-  Shows, enable, disable or removes record of the crontable. _rec__num_ may be 1-8.
+* **cron** _rec__num_ _hour_ _minute_
+  Adds new record to crontable. _rec__num_ may be 1-4.
+* **cron**  [_-r _rec__num_]
+  Shows all or removes specified record from the crontable. _rec__num_ may be 1-4.
 * **date**  
   Shows system date and time.
 * **echo** [_off_|_on_|_hex_]

@@ -99,10 +99,10 @@
 
 ### General commands
 
-* **cron** 2 15 * * *
-  Run the loaded script at the 15th minute of every hour on every day of the week.
-* **cron** 2 -d
-  Disable 2nd record of the crontable.
+* **cron** 2 15 *
+  Run the loaded script at the 15th minute of every hour.
+* **cron** -r 2
+  Removes 2nd record from the crontable.
 * **echo**
   Query local echo status.
 * **echo** on

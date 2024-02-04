@@ -294,12 +294,18 @@ in the program directory).
 
 ### Script operation commands
 
+* **edit** [_LINE_NUM_]
+  Edits loaded script with line editor.
+* **erase**
+  Erases script from buffer.
 * **list**  
   Lists loaded script.
 * **loadscr** _[$]PATH_AND_FILENAME_  
   Loads settings of device, protocol and connection from own format files.
 * **run** _[-s]_  
   Runs loaded script. '-s' parameter means step-by-step program execution.
+* **savescr** _[$]PATH_AND_FILENAME_  
+  Saves loaded script to disc.
 
 <a name="string-handler-commands"></a>
 

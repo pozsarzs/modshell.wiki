@@ -5,11 +5,12 @@ Unix-like operating systems.
 
 ### Releases
 
-The next release will be **0.1-alpha2** with the following changes:
+**v0.1-alpha2:**  
+The next release with the following changes:
 - Bug fixes,
 - Modbus/ASCII and Modbus/RTU communication,
 - handling of constants,
-- two predefined constants and
+- three predefined constants and
 - 28 new command (total: 94).
 - Script syntax highlighting file for Micro.
 

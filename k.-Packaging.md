@@ -10,7 +10,7 @@ The source package contains files for building the following types of packages:
 * ZIP portable package
 * TXZ binary package
 
-**Linux: **
+**Linux:**
 * BIN installer
 * ZIP portable package
 * DEB binary package

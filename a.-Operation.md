@@ -2,12 +2,16 @@ The program can - even automatically - read, write or copy data from one
 device to another (e.g. transferring settings). When copying, the source
 and destination register areas can be different.
 
-The program has a traditional (CLI) or full-screen (TUI) command-line
-interface and is also suitable for running pre-created scripts
+The ModShell program has a traditional (CLI) or full-screen (TUI)
+command-line interface and is also suitable for running pre-created scripts
 independently (as a command interpreter). The program provides help on
 the commands that can be used, and offers possible values when the
 parameters are entered incorrectly. The issued commands are placed in
 history, which can be browsed with the up/down arrow keys.
+
+The XModShell program has graphical interface (GUI), which helps to perform
+several operations with dialog windows, but the original command line input
+remained available for them (e.g. file selection, settings, etc.).
 
 <a name="operating-principle"></a>
 

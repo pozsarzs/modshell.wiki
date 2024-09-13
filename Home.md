@@ -4,6 +4,12 @@ and Modbus/TCP protocols. The program is designed for DOS, Windows and
 Unix-like operating systems.
 
 ### Releases
+**v0.1-alpha3:**  
+The next release will be with the following changes:
+- New source code directory structure,
+- bug fixes,
+- GUI (FreeBSD, Linux and Windows) and
+- Script syntax highlighting file for Midnight Commander.
 
 **v0.1-alpha2:**  
 The next release with the following changes:

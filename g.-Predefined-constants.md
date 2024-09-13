@@ -1,5 +1,3 @@
-**Predefined constants**
-
 |name  |value                              |
 |------|-----------------------------------|
 |$?    |exit value of the commands         |

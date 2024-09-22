@@ -17,18 +17,18 @@
 
 ### Communication commands
 
-* **read** con0 hreg 100 15  
+* **readreg** con0 hreg 100 15  
   Read remote holding registers of the connection #0 from address 100 to 115.
-* **read** con0 hreg $a 15  
+* **readreg** con0 hreg $a 15  
   Read remote holding registers of the connection #0 from address value of the $a to $a+15.
-* **write** con2 coil 10  
+* **writereg** con2 coil 10  
   Write data from to coil address 10 of the connection #2.
-* **write** con2 coil $c  
+* **writereg** con2 coil $c  
   Write data from to coil address value of the $c of the connection #2.
-* **copy** con0 ireg con2 hreg 210 10  
+* **copyreg** con0 ireg con2 hreg 210 10  
   Copy input register content of the connection #0 to holding register content of the
   connection #2 from address 210 to 220.
-* **copy** con0 ireg con2 hreg $a $b  
+* **copyreg** con0 ireg con2 hreg $a $b  
   Copy input register content of the connection #0 to holding register content of the
   connection #2 from address value of the $a to $a+$b.
 * **sercons**
@@ -195,3 +195,9 @@
   Put 5th element of the $name string to $char variable.
 * **upcase** $target $title
   Convert string in title to uppercase and the result is placed in $target.
+
+### System commands
+* **type** $LOGFILE
+  List file in $LOGFILE to console.
+* **ren** $LOGFILE backup
+  Rename file in $LOGFILE to "backup.bak".

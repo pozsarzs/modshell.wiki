@@ -63,6 +63,8 @@ project directory as console.log.
 
 On exit, the command line history, echo mode and colors are preserved.
 
+The program also has basic file and directory management commands.
+
 <a name="script-operations"></a>
 
 ### Script operations
@@ -71,7 +73,13 @@ The script on the disc can be loaded into the already running program and
 started manually.
 
 The loaded script can be edited with a line editor, saved to disk or
-deleted from the buffer.
+deleted from the buffer. The graphical version has a simple editor window
+with syntax highlighting instead of the line editor.
+
+Variables and constants defined before running the script will be deleted.
+It is also possible to observe the values of up to four variables during
+runtime and to keep the final values​of constants and variables created
+during runtime.
 
 <a name="serial-connection"></a>
 

@@ -68,11 +68,11 @@ Notes:
 
 ### Communication commands
 
-* **copy** _con?_ _dinp_|_coil_ _con?_ _coil?_ _[$]ADDRESS_ [_[$]COUNT_]  
+* **copyreg** _con?_ _dinp_|_coil_ _con?_ _coil?_ _[$]ADDRESS_ [_[$]COUNT_]  
   Copies logical data between connections (_con?_). Number of connection
   (_con?_) must be between 0-7, register start _ADDRESS_ and the
   _COUNT_ must be between 1-9999.
-* **copy** _con?_ _ireg_|_hreg_ _con?_ _hreg?_ _[$]ADDRESS_ [_[$]COUNT_]  
+* **copyreg** _con?_ _ireg_|_hreg_ _con?_ _hreg?_ _[$]ADDRESS_ [_[$]COUNT_]  
   Copies numeral data between connections (_con?_). Number of connection
   (_con?_) must be between 0-7, register start _ADDRESS_ and the
   _COUNT_ must be between 1-9999.
@@ -81,7 +81,7 @@ Notes:
 * **mbsrv** _con?_
   Start  internal  Modbus gateway for access other remote device's registers
   with different communication and/or protocol.
-* **read** _con?_ _dinp_|_coil_|_ireg_|_hreg_ _[$]ADDRESS_ [\f[$]ICOUNT]  
+* **readreg** _con?_ _dinp_|_coil_|_ireg_|_hreg_ _[$]ADDRESS_ [\f[$]ICOUNT]  
   Reads one or more remote registers. Number of connection (_con?_)
   must be between 0-7, register start _ADDRESS_ and the _COUNT_ must be
   between 1-9999.
@@ -96,7 +96,7 @@ Notes:
   Number of device (\fIdev?\fP) must be between 0-7.
 * **serwrite** [_dev?_] _"MESSAGE"_
   Writes "MESSAGE" to serial device. Number of device (_dev?_) must be between 0-7.
-* **write** _con?_ _coil_|_hreg_ _[$]ADDRESS_ [_[$]COUNT_]  
+* **writereg** _con?_ _coil_|_hreg_ _[$]ADDRESS_ [_[$]COUNT_]  
   Writes data to one or more remote registers. Number of connection
   (_con?_) must be between 0-7, register start address and the count must be
   between 1-9999.
@@ -105,9 +105,10 @@ Notes:
 
 ### Configuration commands
 
-* **get** _dev?_|_pro?_|_con?_|_prj_  
+* **get** _dev?_|_pro?_|_con?_|_prj_|_timeout_  
   Gets configuration of a device (_dev?_), protocol (_pro?_) or connection
-  (_con?_), or get project name (_prj_). ? number must be 0-7.
+  (_con?_), or gets project name (_prj_) or connection timeout (_timeout_).
+  ? number must be 0-7.
 * **reset** _dev?_|_pro?_|_con?_|_prj_  
   Resets configuration of a device (_dev?_), protocol (_pro?_) or connection
   (_con?_), or reset project name (_prj_). ? number must be 0-7.
@@ -134,6 +135,8 @@ Notes:
 * **set** _prj_ [$]PROJECT_NAME  
   Sets the project name. The name cannot contain spaces or special characters.
   The project directory will also be created with this name.
+* **set** _timeout_ [$]TIMEOUT  
+  Sets the connection timeout in ms.
 
 <a name="file-operation-commands"></a>
 
@@ -296,7 +299,7 @@ in the program directory).
 
 * **edit** [_LINE_NUM_]
   Edits loaded script with line editor.
-* **erase**
+* **erasescr**
   Erases script from buffer.
 * **list**  
   Lists loaded script.
@@ -337,3 +340,24 @@ in the program directory).
   Replace specified element (_[$]OLD_) to _[$]NEW_ in the _$TARGET_ variable.
 * **upcase** _$TARGET_ _[$]VALUE_  
   Converts  string (_[$]VALUE_) to uppercase and the result is placed in _$TARGET_.
+
+###File and directory management system commands
+
+* **dir** _[[$]PATH_AND_DIRECTORYNAME]_
+  Gets name of the actual directory.
+* **dir** _[[$]PATH_AND_DIRECTORYNAME]_
+  Lists content of _[[$]PATH_AND_DIRECTORYNAME]_ directory.
+* **cd** _[[$]PATH_AND_DIRECTORYNAME]_
+  Changes actual directory to _[[$]PATH_AND_DIRECTORYNAME]_.
+* **md** _[$]PATH_AND_DIRECTORYNAME_
+  Makes _[$]PATH_AND_DIRECTORYNAME_ directory.
+* **rd** _[$]PATH_AND_DIRECTORYNAME_
+  Removes _[$]PATH_AND_DIRECTORYNAME_ directory if empty.
+* **del** _[$]PATH_AND_FILENAME_
+  Removes _[$]PATH_AND_FILENAME_ file.
+* **type** _[$]PATH_AND_FILENAME_
+  Lists content of the _[$]PATH_AND_FILENAME_ file.
+* **copy** _[$]PATH_AND_FILENAME_ _[$]NEW_PATH_AND_FILENAME_
+  Copies _[$]PATH_AND_FILENAME_ file to _[$]NEW_PATH_AND_FILENAME_.
+* **ren** _[$]PATH_AND_FILENAME_ _[$]NEW_PATH_AND_FILENAME_
+  Renames a file from _[$]PATH_AND_FILENAME_ to _[$]NEW_PATH_AND_FILENAME_.

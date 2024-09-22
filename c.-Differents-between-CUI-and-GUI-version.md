@@ -40,14 +40,14 @@ independently as a command interpreter.
 |savescr  |Script               |Save script..                    |      |with file open dialog                                     |
 |list     |Script               |List script                      |yes   |                                                          |
 |         |Script               |Edit script..                    |      |with editor window, the 'edit' command cannot be used here|
-|erase    |Script               |Erase script                     |      |                                                          |
+|erasescr |Script               |Erase script                     |      |                                                          |
 |run      |Script               |Run script                       |yes   |                                                          |
 |cls      |Operation            |Clear screen                     |yes   |                                                          |
 |echo swap|Operation            |Swap echo mode                   |yes   |                                                          |
 |readser  |Operation            |Read data from serial port       |      |with dialog                                               |
 |writeser |Operation            |Write data to serial port        |      |with dialog                                               |
-|read     |Operation            |Read data from remote register(s)|      |with dialog                                               |
-|write    |Operation            |Write data to remote register(s) |      |with dialog                                               |
+|readreg  |Operation            |Read data from remote register(s)|      |with dialog                                               |
+|writereg |Operation            |Write data to remote register(s) |      |with dialog                                               |
 |mbgw     |Operation            |Start gateway mode               |      |with dialog                                               |
 |mbsrv    |Operation            |Start client mode                |      |with dialog                                               |
 |const    |Operation            |Show all constants               |yes   |                                                          |

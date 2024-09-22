@@ -8,8 +8,9 @@ Unix-like operating systems.
 The next release will be with the following changes:
 - New source code directory structure,
 - bug fixes,
+- 8 new commands in system category (total: 102),
 - GUI (FreeBSD, Linux and Windows) and
-- Script syntax highlighting file for Midnight Commander.
+- Script syntax highlighting file for MCEdit and Nano.
 
 **v0.1-alpha2:**  
 The next release with the following changes:

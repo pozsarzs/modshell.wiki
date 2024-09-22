@@ -344,9 +344,9 @@ in the program directory).
 ###File and directory management system commands
 
 * **dir** _[[$]PATH_AND_DIRECTORYNAME]_
+  Lists content of actual or _[[$]PATH_AND_DIRECTORYNAME]_ directory.
+* **cd**
   Gets name of the actual directory.
-* **dir** _[[$]PATH_AND_DIRECTORYNAME]_
-  Lists content of _[[$]PATH_AND_DIRECTORYNAME]_ directory.
 * **cd** _[[$]PATH_AND_DIRECTORYNAME]_
   Changes actual directory to _[[$]PATH_AND_DIRECTORYNAME]_.
 * **md** _[$]PATH_AND_DIRECTORYNAME_

@@ -136,7 +136,7 @@ Notes:
   Sets the project name. The name cannot contain spaces or special characters.
   The project directory will also be created with this name.
 * **set** _timeout_ [$]TIMEOUT  
-  Sets the connection timeout in ms.
+  Sets the connection timeout in s.
 
 <a name="file-operation-commands"></a>
 

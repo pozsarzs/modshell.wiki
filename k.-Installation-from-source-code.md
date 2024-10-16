@@ -5,7 +5,7 @@ directory must be included in the PATH.
 
 ### On Unix-like systems
 
-  `Build:      $ ./configure`  
+  `Build:      $ ./configure [cui=no] [gui=no] [stagedir=...]`  
   `            $ make`  
   `Install:    # sudo make install`  
   `Remove:     # make uninstall`  
@@ -13,9 +13,9 @@ directory must be included in the PATH.
 ### On Windows
 
   `Build:      > cd source`  
-  `            > make -f Makefile.win??`  
+  `            > buildw??.bat [/nocui] [/nogui]`  
 
 ### On DOS
 
   `Build:      > cd source`  
-  `            > make -f Makefile.dos`  
+  `            > builddos`  

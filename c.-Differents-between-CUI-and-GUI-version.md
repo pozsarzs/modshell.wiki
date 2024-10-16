@@ -13,7 +13,7 @@ independently as a command interpreter.
 **Available functions from menu and with tool buttons.**
 
 |command    |main menu            |menu entry                |button|note                                   |
-|-----------|---------------------|--------------------------|------|---------------------------------------|
+|:---------:|---------------------|--------------------------|:----:|---------------------------------------|
 |exit       |File                 |Exit                      |yes   |                                       |
 |loadcfg    |Project              |Load configuration        |yes   |with file open dialog                  |
 |savecfg    |Project              |Save configuration        |yes   |with file open dialog                  |

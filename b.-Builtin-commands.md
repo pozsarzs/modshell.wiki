@@ -20,8 +20,8 @@ Notes:
   Calculates cosine of _[$]VALUE_ and the result is placed in _$TARGET_.
 * **cotan** _$TARGET_ _[$]VALUE_
   Calculates cotangent of _[$]VALUE_ and the result is placed in _$TARGET_.
-* **dec** _$TARGET_ _[$]VALUE_
-  Decrements _[$]VALUE_ integer and the result is placed in _$TARGET_.
+* **dec** _$VARIABLE_
+  Decrements _$VARIABLE_ integer.
 * **div** _$TARGET_ _[$]VALUE1_ _[$]VALUE2_  
   Divide _[$]VALUE1_ by _[$]VALUE2_ and the result
   is placed in _$TARGET_. (integer division)
@@ -31,8 +31,8 @@ Notes:
   Divides _[$]VALUE1_ by _[$]VALUE2_ and the result is placed in _$TARGET_. (integer division)
 * **imod** _$TARGET_ _[$]VALUE1_ _[$]VALUE2_
   Divides _[$]VALUE1_ by _[$]VALUE2_ and the result is placed in _$TARGET_. (modulus division)
-* **inc** _$TARGET_ _[$]VALUE_
-  Increments _[$]VALUE_ integer and the result is placed in _$TARGET_.
+* **inc** _$ARIABLE_
+  Increments _$VARIABLE_ integer.
 * **ln** _$TARGET_ _[$]VALUE_
   Calculates natural logarithm of _[$]VALUE_ and the result is placed in _$TARGET_.
 * **mul** _$TARGET_ _[$]VALUE1_ _[$]VALUE2_  
@@ -105,13 +105,13 @@ Notes:
 
 ### Configuration commands
 
-* **get** _dev?_|_pro?_|_con?_|_prj_|_timeout_  
+* **get** _dev?_|_pro?_|_con?_|_project_|_timeout_  
   Gets configuration of a device (_dev?_), protocol (_pro?_) or connection
-  (_con?_), or gets project name (_prj_) or connection timeout (_timeout_).
+  (_con?_), or gets project name (_project_) or connection timeout (_timeout_).
   ? number must be 0-7.
-* **reset** _dev?_|_pro?_|_con?_|_prj_  
+* **reset** _dev?_|_pro?_|_con?_|_project_  
   Resets configuration of a device (_dev?_), protocol (_pro?_) or connection
-  (_con?_), or reset project name (_prj_). ? number must be 0-7.
+  (_con?_), or reset project name (_project_). ? number must be 0-7.
 * **set** _dev?_ _net_ _[$]DEVICE_ _[$]PORT_  
   Sets device (_dev?_) to ethernet (_net_) device. Device number must be
   between 0-7 and port number must be between 0-65535. The _DEVICE_ name on
@@ -132,7 +132,7 @@ Notes:
 * **set** _con?_ _dev?_ _pro?_  
   Assigns a device (_dev?_) and a protocol (_pro?_) to a connection
   (_con?_). ? number must be 0-7.
-* **set** _prj_ [$]PROJECT_NAME  
+* **set** _project_ [$]PROJECT_NAME  
   Sets the project name. The name cannot contain spaces or special characters.
   The project directory will also be created with this name.
 * **set** _timeout_ [$]TIMEOUT  

@@ -2,7 +2,7 @@ Commands with function keys (**F?**) are executed immediately, modifier
 keys (**ALT**-**?**) only make typing easier.
 
 |      key        | command         |
-|-----------------|-----------------|
+|:---------------:|-----------------|
 | **F1**          | help            |
 | **F2**          | savecfg         |
 | **F3**          | loadcfg         |

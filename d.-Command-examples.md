@@ -50,7 +50,7 @@
 
 * **get** dev2  
   Get configuration of a device #2.
-* **reset** prj  
+* **reset** project  
   Reset project name (project name will be 'default').
 * **set** dev0 net /dev/enp0s7 502  
   Set device #0 to '/dev/enp0s7' ethernet device with 502 port.
@@ -71,7 +71,7 @@
   Set protocol #2 to Modbus/TCP with IP address of server.
 * **set** con0 dev0 pro2  
   Assigns a device #0 and protocol #2 to connection #0.
-* **set** prj temp_meter  
+* **set** project temp_meter  
   Set the project name to 'temp_meter'.
 <a name="file-operation-commands"></a>
 

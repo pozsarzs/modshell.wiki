@@ -1,6 +1,6 @@
 **ModShell**
 | value |                   meaning                       |
-|-------|-------------------------------------------------|
+|:-----:|-------------------------------------------------|
 | **0** | Normal exit.                                    |
 | **1** | Terminal size is smaller than 80x25 characters. |
 | **2** | The specified script file does not exist.       |

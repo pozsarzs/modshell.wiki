@@ -200,12 +200,14 @@ in the program directory).
   Shows all or removes specified record from the crontable. _rec__num_ may be 1-4.
 * **date**  
   Shows system date and time.
-* **echo** [_off_|_on_|_hex_]
+* **date** [_$TARGET_]  
+  Shows or write into _$TARGET_ variable system date and time.
+* **echo** [_off_|_on_|_hex_]  
   Queries local echo status or enable/disable it for serial connections.
   Hex means the hexadecimal representation of the bytes.
 * **exit**  
   Exits from program.
-* **goto** _LABEL_
+* **goto** _LABEL_  
   Jumps to specified label (only in script).
 * **for** _$VARIABLE_ _[$]VALUE1_ **to** _[$]VALUE2_ **do** _COMMAND_
   Loop iteration. Increments _$VARIABLE_ from _[$]VALUE1_ to  _[$]VALUE2_ and does _COMMAND_.

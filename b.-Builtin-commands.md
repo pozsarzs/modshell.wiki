@@ -8,60 +8,60 @@ Notes:
 
 ### Arithmetical commands
 
-* **add** _$TARGET_ _[$]VALUE1_ _[$]VALUE2_
+* **add** _$TARGET_ _[$]VALUE1_ _[$]VALUE2_  
   Adds the two values or variables (_[$]VALUE1_ _[$]VALUE2_)
   and the result is placed in _$TARGET_.
-* **avg** _$TARGET_ _[$]VALUE1_ _[$]VALUE2_ _[[$]VALUE3...6]_
+* **avg** _$TARGET_ _[$]VALUE1_ _[$]VALUE2_ _[[$]VALUE3...6]_  
   Calculates average of 2-5 numbers and the result is placed in _$TARGET_.
-* **conv** _bin_|_dec_|_hex_|_oct_ _bin_|_dec_|_hex_|_oct_ _[$]VALUE_  
-  convert numbers between binary, decimal, hexadecimal and octal numeral system.
-  _VALUE_ must be between 0 and 65535
-* **cos** _$TARGET_ _[$]VALUE_
+* **conv** _$TARGET_ _bin_|_dec_|_hex_|_oct_ _bin_|_dec_|_hex_|_oct_ _[$]VALUE_  
+  Converts numbers between binary, decimal, hexadecimal and octal numeral system.
+  Result placed in \fI$TARGET\fP variable.
+  _VALUE_ must be between 0 and 65535.
+* **cos** _$TARGET_ _[$]VALUE_  
   Calculates cosine of _[$]VALUE_ and the result is placed in _$TARGET_.
-* **cotan** _$TARGET_ _[$]VALUE_
+* **cotan** _$TARGET_ _[$]VALUE_  
   Calculates cotangent of _[$]VALUE_ and the result is placed in _$TARGET_.
-* **dec** _$VARIABLE_
+* **dec** _$VARIABLE_  
   Decrements _$VARIABLE_ integer.
 * **div** _$TARGET_ _[$]VALUE1_ _[$]VALUE2_  
-  Divide _[$]VALUE1_ by _[$]VALUE2_ and the result
-  is placed in _$TARGET_. (integer division)
-* **exp** _$TARGET_ _[$]VALUE_
+  Divide _[$]VALUE1_ by _[$]VALUE2_ and the result is placed in _$TARGET_. (integer division)
+* **exp** _$TARGET_ _[$]VALUE_  
   Calculates  natural  exponential of _[$]VALUE_ and the result is placed in _$TARGET_.
-* **idiv** _$TARGET_ _[$]VALUE1_ _[$]VALUE2_
+* **idiv** _$TARGET_ _[$]VALUE1_ _[$]VALUE2_  
   Divides _[$]VALUE1_ by _[$]VALUE2_ and the result is placed in _$TARGET_. (integer division)
-* **imod** _$TARGET_ _[$]VALUE1_ _[$]VALUE2_
+* **imod** _$TARGET_ _[$]VALUE1_ _[$]VALUE2_  
   Divides _[$]VALUE1_ by _[$]VALUE2_ and the result is placed in _$TARGET_. (modulus division)
-* **inc** _$ARIABLE_
+* **inc** _$ARIABLE_  
   Increments _$VARIABLE_ integer.
-* **ln** _$TARGET_ _[$]VALUE_
+* **ln** _$TARGET_ _[$]VALUE_  
   Calculates natural logarithm of _[$]VALUE_ and the result is placed in _$TARGET_.
 * **mul** _$TARGET_ _[$]VALUE1_ _[$]VALUE2_  
   Multiply the two two values or variables (_[$]VALUE1_ _[$]VALUE2_)
   and the result is placed in _$TARGET_.
-* **mulinv** _$TARGET_ _[$]VALUE_
+* **mulinv** _$TARGET_ _[$]VALUE_  
   Calculates  multiplicative inverse of _[$]VALUE_ and the result is placed in _$TARGET_.
-* **odd** _$TARGET_ _[$]VALUE_
+* **odd** _$TARGET_ _[$]VALUE_  
   Decides whether the integer _[$]VALUE_ is even or odd.
-* **pow** _$TARGET_ _[$]BASE_ _[$]EXPONENT_
+* **pow** _$TARGET_ _[$]BASE_ _[$]EXPONENT_  
   Calculates _[$]EXPONENT_ exponentiation of the _[$]BASE_ and the result is placed in _$TARGET_.
-* **pow2** _$TARGET_ _[$]EXPONENT_
+* **pow2** _$TARGET_ _[$]EXPONENT_  
   Calculates _[$]EXPONENT_ exponentiation of two and the result is placed in _$TARGET_.
-* **prop** _$TARGET_ _[$]MIN_ _[$]MAX_ _[$]ZERO_ _[$]SPAN_ _[$]VALUE_
+* **prop** _$TARGET_ _[$]MIN_ _[$]MAX_ _[$]ZERO_ _[$]SPAN_ _[$]VALUE_  
   Propotional value calculation (for example: 4-20 mA current loop and measured value).
-* **rnd** _$TARGET_ _[$]VALUE_
+* **rnd** _$TARGET_ _[$]VALUE_  
   Makes random integer number between 0 and _[$]VALUE_ and the result is placed in _$TARGET_.
-* **round** _$TARGET_ _[$]VALUE_ _[$]DECPLACES_
+* **round** _$TARGET_ _[$]VALUE_ _[$]DECPLACES_  
   Round value or variable (_[$]VALUE)_ to _[$]DECPLACES_
   decimal places and the result is placed in _$TARGET_.
-* **sin** _$TARGET_ _[$]VALUE_
+* **sin** _$TARGET_ _[$]VALUE_  
   Calculates sine of _[$]VALUE_ and the result is placed in _$TARGET_.
-* **sqr** _$TARGET_ _[$]VALUE_
+* **sqr** _$TARGET_ _[$]VALUE_  
   Calculates square of _[$]VALUE_ and the result is placed in _$TARGET_.
-* **sqrt** _$TARGET_ _[$]VALUE_
+* **sqrt** _$TARGET_ _[$]VALUE_  
   Calculates square root of _[$]VALUE_ and the result is placed in _$TARGET_.
 * **sub** _$TARGET_ _[$]VALUE1_ _[$]VALUE2_  
   Substract _[$]VALUE2_ from _[$]VALUE1_ and the result is placed in _$TARGET_.
-* **tan** _$TARGET_ _[$]VALUE_
+* **tan** _$TARGET_ _[$]VALUE_  
   Calculates tangent of _[$]VALUE_ and the result is placed in _$TARGET_.
 
 <a name="communication-commands"></a>
@@ -76,25 +76,25 @@ Notes:
   Copies numeral data between connections (_con?_). Number of connection
   (_con?_) must be between 0-7, register start _ADDRESS_ and the
   _COUNT_ must be between 1-9999.
-* **mbgw** _con?_ _con?_
+* **mbgw** _con?_ _con?_  
   Start internal Modbus slave/server for remote access own registers.
-* **mbsrv** _con?_
+* **mbsrv** _con?_  
   Start  internal  Modbus gateway for access other remote device's registers
   with different communication and/or protocol.
 * **readreg** _con?_ _dinp_|_coil_|_ireg_|_hreg_ _[$]ADDRESS_ [\f[$]ICOUNT]  
   Reads one or more remote registers. Number of connection (_con?_)
   must be between 0-7, register start _ADDRESS_ and the _COUNT_ must be
   between 1-9999.
-* **sercons** [_dev?_]
+* **sercons** [_dev?_]  
   Opens a simple serial console. Data traffic is logged to the project directory
   named _console.log_. Number of device (_dev?_) must be between 0-7.
-* **serread** [_dev?_] [_$TARGET_]
+* **serread** [_dev?_] [_$TARGET_]  
   Reads string from serial device to variable _$TARGET_ or write screen.
   Number of device (_dev?_) must be between 0-7.
-* **serwrite** [_dev?_] _$MESSAGE_
+* **serwrite** [_dev?_] _$MESSAGE_  
   Writes string to serial device from _$MESSAGE_.
   Number of device (\fIdev?\fP) must be between 0-7.
-* **serwrite** [_dev?_] _"MESSAGE"_
+* **serwrite** [_dev?_] _"MESSAGE"_  
   Writes "MESSAGE" to serial device. Number of device (_dev?_) must be between 0-7.
 * **writereg** _con?_ _coil_|_hreg_ _[$]ADDRESS_ [_[$]COUNT_]  
   Writes data to one or more remote registers. Number of connection
@@ -146,11 +146,11 @@ The specified parameter does not contain a path, the file will be saved in the
 project directory in the user's home directory (on DOS, in project directory
 in the program directory).
 
-* **applog** _[$]LOGFILE_ _$TEXT_ _[$]LEVEL_ _[[$]VALUE1]_ ... _[[$]VALUE4]_
+* **applog** _[$]LOGFILE_ _$TEXT_ _[$]LEVEL_ _[[$]VALUE1]_ ... _[[$]VALUE4]_  
   Appends a record to _$LOGFILE_. The record contains timestamp, message level and the
   text. The level can be 0-4: NOTE, MESSAGE, WARNING, ERROR, DEBUG. The text contains
   the level can contain $$1-$4 variables, these can be specified on the command line.
-* **applog** _[$]LOGFILE_ _"TEXT\ $$1\ TEXT"_ _[$]LEVEL_ _[[$]VALUE1]_
+* **applog** _[$]LOGFILE_ _"TEXT\ $$1\ TEXT"_ _[$]LEVEL_ _[[$]VALUE1]_  
   Appends a record to _$LOGFILE_. The record contains timestamp, message level and the
   text. The level can be 0-4: NOTE, MESSAGE, WARNING, ERROR, DEBUG. The text contains
   the level can contain $$1-$4 variables, these can be specified on the command line.
@@ -176,13 +176,13 @@ in the program directory).
 
 ### General commands
 
-* **ascii** _[dec|hex]_
+* **ascii** _[dec|hex]_  
   Shows ASCII table (0-127 characters) with decimal or hexadecimal numbers.
-* **beep**
+* **beep**  
   Make a beep.
 * **cls**  
   Clears screen.
-* **color** _[$]FOREGROUND_ _[$]BACKGROUND_  _[$]RXDTEXT_ _[$]TXDTEXT_ _[$]VARMON_
+* **color** _[$]FOREGROUND_ _[$]BACKGROUND_  _[$]RXDTEXT_ _[$]TXDTEXT_ _[$]VARMON_  
   Sets foreground and background color in full screen mode.
 
   _Colors:_  
@@ -191,12 +191,12 @@ in the program directory).
     `2: green  6: brown      10: lightgreen  14: yellow`  
     `3: cyan   7: lightgray  11: lightcyan   15: white`  
 
-* **const** _CONSTANT_ _[[$]VALUE]_
+* **const** _CONSTANT_ _[[$]VALUE]_  
   Defines new constant (_CONSTANT_) and assign value (_VALUE_). Use a backslash
   before a space.
-* **cron** _rec__num_ _hour_ _minute_
+* **cron** _rec__num_ _hour_ _minute_  
   Adds new record to crontable. _rec__num_ may be 1-4.
-* **cron**  [_-r _rec__num_]
+* **cron**  [_-r _rec__num_]  
   Shows all or removes specified record from the crontable. _rec__num_ may be 1-4.
 * **date**  
   Shows system date and time.
@@ -209,15 +209,15 @@ in the program directory).
   Exits from program.
 * **goto** _LABEL_  
   Jumps to specified label (only in script).
-* **for** _$VARIABLE_ _[$]VALUE1_ **to** _[$]VALUE2_ **do** _COMMAND_
+* **for** _$VARIABLE_ _[$]VALUE1_ **to** _[$]VALUE2_ **do** _COMMAND_  
   Loop iteration. Increments _$VARIABLE_ from _[$]VALUE1_ to  _[$]VALUE2_ and does _COMMAND_.
-* **help** _[[$]COMMAND]_
+* **help** _[[$]COMMAND]_  
   Shows description or usage of the builtin commands.
-* **if** _[$]VALUE1_ _RELATIONAL_SIGN_ _[$]VALUE2_ **then** _COMMAND_
+* **if** _[$]VALUE1_ _RELATIONAL_SIGN_ _[$]VALUE2_ **then** _COMMAND_  
   Selection statement. _RELATIONAL__SIGN_: < <= = >= >.
-* **label** _LABEL_
+* **label** _LABEL_  
   Define label (only in script).
-* **pause** [_[$]TIME_]
+* **pause** [_[$]TIME_]  
   Waits for a keystroke or specified time.
 * **print** _dinp_|_coil_|_ireg_|_hreg_ _[$]ADDRESS_ [_[$]COUNT_] _[-n]_  
   Prints content of the one or more registers. Register start _ADDRESS_ and
@@ -234,9 +234,9 @@ in the program directory).
 * **var** _VARIABLE_ [_[$]VALUE_]  
   Defines new variable (_VARIABLE_) and assign value (_VALUE_).
   Use a backslash before a space.
-* **varmon** _off_|_on_
+* **varmon** _off_|_on_  
   Enable/disable variable monitor.
-* **varmon** _$VARIABLE_ _off_|_on_
+* **varmon** _$VARIABLE_ _off_|_on_  
   Enable/disable monitoring of the specified variable.
 * **ver**  
   Shows version and build information of this program.
@@ -249,7 +249,7 @@ in the program directory).
   Performs the AND operation between the two values or variables
   (_[$]VALUE1_ _[$]VALUE2_) and the result is placed in
   _$TARGET_.
-* **bit** _$TARGET_ _[$]VALUE1_ _[$]VALUE2_
+* **bit** _$TARGET_ _[$]VALUE1_ _[$]VALUE2_  
   Returns with the specified bit _[$]VALUE2_ of the _[$]VALUE1_.
 * **not** _$TARGET_ _[$]VALUE_  
   Performs the NOT operation on value or variable (_[$]VALUE_)
@@ -258,10 +258,10 @@ in the program directory).
   Performs the OR operation between the two values or variables
   (_[$]VALUE1_ _[$]VALUE2_) and the result is placed in
   _$TARGET_.
-* **roll** _$TARGET_ _[$]VALUE1_ _[$]VALUE2_
+* **roll** _$TARGET_ _[$]VALUE1_ _[$]VALUE2_  
   Rolls bits of the [$]VALUE1 to the left by position [$]VALUE2 and the
   result is placed in $TARGET.
-* **rols** _$TARGET_ _[$]VALUE1_ _[$]VALUE2_
+* **rols** _$TARGET_ _[$]VALUE1_ _[$]VALUE2_  
   Rolls bits of the [$]VALUE1 to the right by position [$]VALUE2 and the
   result is placed in $TARGET.
 * **shl** _$TARGET_ _[$]VALUE1_ _[$]VALUE2_  
@@ -299,9 +299,9 @@ in the program directory).
 
 ### Script operation commands
 
-* **edit** [_LINE_NUM_]
+* **edit** [_LINE_NUM_]  
   Edits loaded script with line editor.
-* **erasescr**
+* **erasescr**  
   Erases script from buffer.
 * **list**  
   Lists loaded script.
@@ -318,48 +318,48 @@ in the program directory).
 
 * **chr** _$TARGET_ _[$]VALUE_  
   Converts byte value (_[$]VALUE_) to char value and the result is  placed  in _$TARGET_.
-* **concat** _$TARGET_ _[$]VALUE1_ _[$]VALUE2_
+* **concat** _$TARGET_ _[$]VALUE1_ _[$]VALUE2_  
   Concatenates two string and the result is placed in _$TARGET_.
 * **length** _$TARGET_ _[$]VALUE_  
   Puts length of the string (_[$]VALUE_) to _$TARGET_.
 * **lowcase** _$TARGET_ _[$]VALUE_  
   Converts  string (_[$]VALUE_) to lowercase and the result is placed in _$TARGET_.
-* **mklrc** _$TARGET_ _[$]STRING_
+* **mklrc** _$TARGET_ _[$]STRING_  
   Make LRC of the _[$]STRING_
-* **mkcrc** _$TARGET_ _[$]STRING_
+* **mkcrc** _$TARGET_ _[$]STRING_  
   Make CRC of the _[$]STRING_
 * **ord** _$TARGET_ _[$]VALUE_  
   Converts char value (_[$]VALUE_) to byte value and the result is  placed  in _$TARGET_.
-* **strdel** _$TARGET_ _[$]PLACE_ _[$]COUNT_
+* **strdel** _$TARGET_ _[$]PLACE_ _[$]COUNT_  
   Delete specified element(s) (_[$]PLACE_ _[$]COUNT_) of the _$TARGET_ variable.
-* **strfind** _$TARGET_ _[$]VALUE_
+* **strfind** _$TARGET_ _[$]VALUE_  
   Delete specified element (_[$]VALUE_) in the _$TARGET_ variable.
-* **strins** _$TARGET_ _[$]PLACE_ _[$]VALUE_
+* **strins** _$TARGET_ _[$]PLACE_ _[$]VALUE_  
   Insert specified element (_[$]VALUE_) into the _$TARGET_ variable.
 * **stritem** _$TARGET_ _[$]VALUE1_ _[$]VALUE2_  
   Puts specified (_[$]VALUE2_) element of the string (_[$]VALUE1_) to _$TARGET_.
-* **strrepl** _$TARGET_ _[$]OLD_ _[$]NEW_
+* **strrepl** _$TARGET_ _[$]OLD_ _[$]NEW_  
   Replace specified element (_[$]OLD_) to _[$]NEW_ in the _$TARGET_ variable.
 * **upcase** _$TARGET_ _[$]VALUE_  
   Converts  string (_[$]VALUE_) to uppercase and the result is placed in _$TARGET_.
 
 ###File and directory management system commands
 
-* **dir** _[[$]PATH_AND_DIRECTORYNAME]_
+* **dir** _[[$]PATH_AND_DIRECTORYNAME]_  
   Lists content of actual or _[[$]PATH_AND_DIRECTORYNAME]_ directory.
-* **cd**
+* **cd**  
   Gets name of the actual directory.
-* **cd** _[[$]PATH_AND_DIRECTORYNAME]_
+* **cd** _[[$]PATH_AND_DIRECTORYNAME]_  
   Changes actual directory to _[[$]PATH_AND_DIRECTORYNAME]_.
-* **md** _[$]PATH_AND_DIRECTORYNAME_
+* **md** _[$]PATH_AND_DIRECTORYNAME_  
   Makes _[$]PATH_AND_DIRECTORYNAME_ directory.
-* **rd** _[$]PATH_AND_DIRECTORYNAME_
+* **rd** _[$]PATH_AND_DIRECTORYNAME_  
   Removes _[$]PATH_AND_DIRECTORYNAME_ directory if empty.
-* **del** _[$]PATH_AND_FILENAME_
+* **del** _[$]PATH_AND_FILENAME_  
   Removes _[$]PATH_AND_FILENAME_ file.
-* **type** _[$]PATH_AND_FILENAME_
+* **type** _[$]PATH_AND_FILENAME_  
   Lists content of the _[$]PATH_AND_FILENAME_ file.
-* **copy** _[$]PATH_AND_FILENAME_ _[$]NEW_PATH_AND_FILENAME_
+* **copy** _[$]PATH_AND_FILENAME_ _[$]NEW_PATH_AND_FILENAME_  
   Copies _[$]PATH_AND_FILENAME_ file to _[$]NEW_PATH_AND_FILENAME_.
-* **ren** _[$]PATH_AND_FILENAME_ _[$]NEW_PATH_AND_FILENAME_
+* **ren** _[$]PATH_AND_FILENAME_ _[$]NEW_PATH_AND_FILENAME_  
   Renames a file from _[$]PATH_AND_FILENAME_ to _[$]NEW_PATH_AND_FILENAME_.

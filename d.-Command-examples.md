@@ -4,11 +4,11 @@
 
 * **add** $result 12 13  
   Adds 12 and 13, and the result is placed in $result.
-* **conv** bin hex 1011000010110100  
-  Convert 45236 in binary to hex (result: B0B4).
-* **conv** hex dec $I  
-  Convert value of the $I in hexadecimal to decimal.
-* **round** $result 12.01023 2
+* **conv** $result bin hex 1011000010110100  
+  Convert 45236 in binary to hexadecimal, the result placed in $result (B0B4).
+* **conv** $result hex dec $i  
+  Convert value of the $i in hexadecimal to decimal, result placed in $result.
+* **round** $result 12.01023 2  
   Round 12.01023 to decimal places, and the result (12.01) is placed in $result.
 * **subs** $result 12 13  
   Substract 13 from 12, and the result is placed in $result.
@@ -31,17 +31,17 @@
 * **copyreg** con0 ireg con2 hreg $a $b  
   Copy input register content of the connection #0 to holding register content of the
   connection #2 from address value of the $a to $a+$b.
-* **sercons**
+* **sercons**  
   Open serial console with requesting device number.
-* **sercons** dev0
+* **sercons** dev0  
   Open serial console with dev0 device.
-* **serread** dev0
+* **serread** dev0  
   Read string from dev0 device and write to screen.
-* **serread** dev0 $target
+* **serread** dev0 $target  
   Read string from dev0 device and write to $target variable.
-* **serwrite** dev0 "The\ quick\ brown\ fox\ jumps\ over\ the\ lazy\ dog."
+* **serwrite** dev0 "The\ quick\ brown\ fox\ jumps\ over\ the\ lazy\ dog."  
   Write string to dev0 device.
-* **serwrite** dev0 "$message"
+* **serwrite** dev0 "$message"  
   Write string from $message variable to dev0 device.
 
 <a name="configuration-commands"></a>
@@ -99,25 +99,25 @@
 
 ### General commands
 
-* **cron** 2 15 *
+* **cron** 2 15 *  
   Run the loaded script at the 15th minute of every hour.
-* **cron** -r 2
+* **cron** -r 2  
   Removes 2nd record from the crontable.
-* **echo**
+* **echo**  
   Query local echo status.
-* **echo** on
+* **echo** on  
   Enable local echo it for serial connections.
-* **echo** hex
+* **echo** hex  
   Enable local echo with hexadecimal representation of the bytes.
 * **help**  
   Show short description of the useable commands.
 * **help** set  
   Show usage of help command.
-* **pause**
+* **pause**  
   Wait for a key press.
-* **pause** 5
+* **pause** 5  
   Wait for 5 sec.
-* **pause** $time
+* **pause** $time  
   Wait for value of the $time sec.
 * **print** $a -n  
   Print value of the $a variable without new line.
@@ -187,17 +187,17 @@
 
 ### String handler commands
 
-* **chr** $ch $b
+* **chr** $ch $b  
   Convert byte type value in $b to character and the result is placed in $ch.
-* **length** $length "abcdef"
+* **length** $length "abcdef"  
   Put length of the specified string to $length variable.
-* **stritem** $char $name 5
+* **stritem** $char $name 5  
   Put 5th element of the $name string to $char variable.
-* **upcase** $target $title
+* **upcase** $target $title  
   Convert string in title to uppercase and the result is placed in $target.
 
 ### System commands
-* **type** $LOGFILE
+* **type** $LOGFILE  
   List file in $LOGFILE to console.
-* **ren** $LOGFILE backup
+* **ren** $LOGFILE backup  
   Rename file in $LOGFILE to "backup.bak".

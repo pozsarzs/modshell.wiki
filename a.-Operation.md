@@ -21,11 +21,13 @@ It must be defined the I/O devices, then the protocols and the
 connections. There can be eight of each. The data traffic takes place
 between the preset connections. In all cases, the data is sent to or read
 from the internal buffer. The size of the buffer is suitable for storing
-2*9999 logical and word values of the same size. One hundred and
-twenty-eight variables can be created in the program, to which we can
-assign a value of any type (eg.: string, boolean or integer register
-value, real number, etc.) Variables can be used to perform logical and
-arithmetical operations, and can be used to pass values to commands.
+2*9999 logical and word values of the same size.
+
+One hundred and twenty-eight variables and sixteen array
+(which can also be constants) can be created in the program, to which
+we can assign a value of any type (eg.: string, boolean or integer register
+value, real number, etc.). Variables and constants can be used to perform
+logical and arithmetical operations, and can be used to pass values to commands.
 
 <a name="projects"></a>
 

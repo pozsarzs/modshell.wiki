@@ -1,3 +1,5 @@
+**ModShell**
+
 * **LANG**  
   This is the system language on DOS and Unix-like operating systems.
 * **PKTDRVINT**  
@@ -5,3 +7,8 @@
   required. It uses an x86 interrupt number (INT) between 0x60 and 0x80.
   This variable tells the program this value. If there is no or it is
   empty, then the default 0x60 will be used.
+
+**XModShell**
+
+* **LANG**  
+  This is the system language on DOS and Unix-like operating systems.

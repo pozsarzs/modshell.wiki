@@ -1,7 +1,8 @@
 Notes:
   - register: local buffer register;
   - remote register: register of the connected device;
-  - The '$' sign indicates a variable not a direct value.
+  - The '$' sign indicates value of a variable or constant not a direct value.
+  - The symbol '[x]' indicates the element number of a variable or constant array.
   - The exit value of the commands is in the '$?' constant.
 
 <a name="arithmetical-commands"></a>
@@ -175,11 +176,24 @@ in the program directory).
 <a name="general-commands"></a>
 
 ### General commands
-
+* **arrclear** _ARRAY_  
+  Clears content of an array.
+* **arrcopy** _TARGET_ _SOURCE_ _[$]COUNT_  
+  Copies elements of an array to an another one.
+* **arrfill** _ARRAY_ _[$]DATA_  
+  Fills an array with _[$]DATA_.
+* **arrsize** _ARRAY_ _[[$]SIZE]_  
+  Gets or sets size of an array.
 * **ascii** _[dec|hex]_  
   Shows ASCII table (0-127 characters) with decimal or hexadecimal numbers.
 * **beep**  
   Make a beep.
+* **carr**  
+  Prints all defined constant arrays.
+* **carr** _ARRAY_  
+  Prints values of the _ARRAY_ constant array.
+* **carr** _ARRAY_ _SIZE_  
+  Defines new _SIZE_ size _ARRAY_ constant array.
 * **cls**  
   Clears screen.
 * **color** _[$]FOREGROUND_ _[$]BACKGROUND_  _[$]RXDTEXT_ _[$]TXDTEXT_ _[$]VARMON_  
@@ -207,16 +221,18 @@ in the program directory).
   Hex means the hexadecimal representation of the bytes.
 * **exit**  
   Exits from program.
-* **goto** _LABEL_  
-  Jumps to specified label (only in script).
 * **for** _$VARIABLE_ _[$]VALUE1_ **to** _[$]VALUE2_ **do** _COMMAND_  
   Loop iteration. Increments _$VARIABLE_ from _[$]VALUE1_ to  _[$]VALUE2_ and does _COMMAND_.
+* **goto** _LABEL_  
+  Jumps to specified label (only in script).
 * **help** _[[$]COMMAND]_  
   Shows description or usage of the builtin commands.
 * **if** _[$]VALUE1_ _RELATIONAL_SIGN_ _[$]VALUE2_ **then** _COMMAND_  
   Selection statement. _RELATIONAL__SIGN_: < <= = >= >.
 * **label** _LABEL_  
   Define label (only in script).
+* **let** _$VARIABLE_ _[$]VALUE_  
+  Sets value of a variable or constant _$VARIABLE_ to value _[$]VALUE_.
 * **pause** [_[$]TIME_]  
   Waits for a keystroke or specified time.
 * **print** _dinp_|_coil_|_ireg_|_hreg_ _[$]ADDRESS_ [_[$]COUNT_] _[-n]_  
@@ -232,12 +248,18 @@ in the program directory).
 * **var**  
   Prints all defined variables with their values.
 * **var** _VARIABLE_ [_[$]VALUE_]  
-  Defines new variable (_VARIABLE_) and assign value (_VALUE_).
-  Use a backslash before a space.
+  Defines new variable (_VARIABLE_) and assign value (_VALUE_). Use
+  a backslash before a space.
 * **varmon** _off_|_on_  
   Enable/disable variable monitor.
 * **varmon** _$VARIABLE_ _off_|_on_  
   Enable/disable monitoring of the specified variable.
+* **varr**  
+  Prints all defined variable arrays.
+* **varr** _ARRAY_  
+  Prints values of the _ARRAY_ variable array.
+* **varr** _ARRAY_ _SIZE_  
+  Defines new _SIZE_ size _ARRAY_ variable array.
 * **ver**  
   Shows version and build information of this program.
 
@@ -287,8 +309,6 @@ in the program directory).
   If register type is discrete input (_dinp_) and coil
   (_coil_), _VALUE_ must be 0/1, l/h or false/true. If it is input register
   (_ireg_) or holding register (_hreg_), _VALUE_ must be 0-65535.
-* **let** _$VARIABLE_ _[$]VALUE_  
-  Sets value of a variable _$VARIABLE_ to value _[$]VALUE_.
 * **let** _$VARIABLE_ _dinp_|_coil_|_ireg_|_hreg_ _[$]ADDRESS_  
   Set value of a variable _$VARIABLE_ from register content. Register start address
   and must be between 1-9999, If register type is discrete input (_dinp_) and coil
@@ -345,21 +365,27 @@ in the program directory).
 
 ###File and directory management system commands
 
-* **dir** _[[$]PATH_AND_DIRECTORYNAME]_  
-  Lists content of actual or _[[$]PATH_AND_DIRECTORYNAME]_ directory.
 * **cd**  
   Gets name of the actual directory.
 * **cd** _[[$]PATH_AND_DIRECTORYNAME]_  
   Changes actual directory to _[[$]PATH_AND_DIRECTORYNAME]_.
+* **chkdevlock** _[$]DEVICE_
+  Check _[$]DEVICE_ device lock file.
+* **copy** _[$]PATH_AND_FILENAME_ _[$]NEW_PATH_AND_FILENAME_  
+  Copies _[$]PATH_AND_FILENAME_ file to _[$]NEW_PATH_AND_FILENAME_.
+* **dir** _[[$]PATH_AND_DIRECTORYNAME]_  
+  Lists content of actual or _[[$]PATH_AND_DIRECTORYNAME]_ directory.
+* **del** _[$]PATH_AND_FILENAME_  
+  Removes _[$]PATH_AND_FILENAME_ file.
+* **exist** _[$]PATH_AND_FILENAME_
+  Existence of _[$]PATH_AND_FILENAME_ file or directory.
 * **md** _[$]PATH_AND_DIRECTORYNAME_  
   Makes _[$]PATH_AND_DIRECTORYNAME_ directory.
 * **rd** _[$]PATH_AND_DIRECTORYNAME_  
   Removes _[$]PATH_AND_DIRECTORYNAME_ directory if empty.
-* **del** _[$]PATH_AND_FILENAME_  
-  Removes _[$]PATH_AND_FILENAME_ file.
-* **type** _[$]PATH_AND_FILENAME_  
-  Lists content of the _[$]PATH_AND_FILENAME_ file.
-* **copy** _[$]PATH_AND_FILENAME_ _[$]NEW_PATH_AND_FILENAME_  
-  Copies _[$]PATH_AND_FILENAME_ file to _[$]NEW_PATH_AND_FILENAME_.
 * **ren** _[$]PATH_AND_FILENAME_ _[$]NEW_PATH_AND_FILENAME_  
   Renames a file from _[$]PATH_AND_FILENAME_ to _[$]NEW_PATH_AND_FILENAME_.
+* **rmdevlock** _[$]DEVICE_
+  Remove _[$]DEVICE_ device lock file.
+* **type** _[$]PATH_AND_FILENAME_  
+  Lists content of the _[$]PATH_AND_FILENAME_ file.

@@ -113,6 +113,12 @@
   Show short description of the useable commands.
 * **help** set  
   Show usage of help command.
+* **let** $a 10  
+  Set $a variable to 10.
+* **let** $a $b  
+  Set $a variable to value of $b.
+* **let** $numbers[11] $i
+  Set 12th (0..11) element of the $numbers array to value of $i.
 * **pause**  
   Wait for a key press.
 * **pause** 5  
@@ -127,6 +133,8 @@
   Define $a variable and assign 12 value to it.
 * **var** B $a  
   Define $b variable and assign value of the $a.
+* **varr** numbers 20  
+  Define 20 size numbers array.
 
 <a name="logical-commands"></a>
 
@@ -165,10 +173,6 @@
   Set value of the input register (address value of the $a) to value of the $b.
 * **let** $a ireg 100  
   Set $a to input register address 100.
-* **let** $a 10  
-  Set $a variable to 10.
-* **let** $a $b  
-  Set $a variable to value of $b.
 * **print** ireg 10 10  
   Print value of the input register address 10 to 20.
 * **print** ireg $a $b  

@@ -178,8 +178,6 @@ in the program directory).
 ### General commands
 * **arrclear** _ARRAY_  
   Clears content of an array.
-* **arrcopy** _TARGET_ _SOURCE_ _[$]COUNT_  
-  Copies elements of an array to an another one.
 * **arrfill** _ARRAY_ _[$]DATA_  
   Fills an array with _[$]DATA_.
 * **arrsize** _ARRAY_ _[[$]SIZE]_  

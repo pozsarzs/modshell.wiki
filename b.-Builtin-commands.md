@@ -187,9 +187,9 @@ in the program directory).
 * **beep**  
   Make a beep.
 * **carr**  
-  Prints all defined constant arrays.
+  Prints all defined constant arrays with their size.
 * **carr** _ARRAY_  
-  Prints values of the _ARRAY_ constant array.
+  Defines new zero size _ARRAY_ constant array.
 * **carr** _ARRAY_ _SIZE_  
   Defines new _SIZE_ size _ARRAY_ constant array.
 * **cls**  
@@ -253,9 +253,9 @@ in the program directory).
 * **varmon** _$VARIABLE_ _off_|_on_  
   Enable/disable monitoring of the specified variable.
 * **varr**  
-  Prints all defined variable arrays.
+  Prints all defined variable arrays with their size.
 * **varr** _ARRAY_  
-  Prints values of the _ARRAY_ variable array.
+  Defines new zero size _ARRAY_ variable array.
 * **varr** _ARRAY_ _SIZE_  
   Defines new _SIZE_ size _ARRAY_ variable array.
 * **ver**  

@@ -181,7 +181,7 @@ in the program directory).
 * **arrfill** _ARRAY_ _[$]DATA_  
   Fills an array with _[$]DATA_.
 * **arrsize** _ARRAY_ _[[$]SIZE]_  
-  Gets or sets size of an array.
+  Sets size of an array.
 * **ascii** _[dec|hex]_  
   Shows ASCII table (0-127 characters) with decimal or hexadecimal numbers.
 * **beep**  

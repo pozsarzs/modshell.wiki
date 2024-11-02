@@ -1,11 +1,23 @@
 This is a utility that can be used on several operating systems, which
 can communicate with connected equipment using Modbus/ASCII, Modbus/RTU
-and Modbus/TCP protocols. The program is designed for DOS, Windows and
-Unix-like operating systems.
+and Modbus/TCP protocols. The basic communication protocol of the program
+is Modbus, but DCON was also implemented due to communication with other
+devices (e.g. ADAM). The range of foreign protocols may be expanded later.
+The program is designed for DOS, Windows and Unix-like operating systems.
 
 ### Releases
+**v0.1-beta1:**  
+First user test release will be with the following changes:
+ - DCON communication,
+ - Modbus/TCP communication (Unix-like OS and Windows versions),
+ - `chkdevlock`/`rmdevlock` commands (only *nix versions), 
+ - `exist` command,
+ - support for variable and constant arrays,
+ - syntax highlighting file for Vim/Neovim,
+ - syntax highlighting file for Scite.
+
 **v0.1-alpha3:**  
-The next release will be with the following changes:
+The next release with the following changes:
 - New source code directory structure,
 - bug fixes,
 - 8 new commands in system category (total: 102),

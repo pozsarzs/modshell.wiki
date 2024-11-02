@@ -79,22 +79,18 @@ Notes:
   _COUNT_ must be between 1-9999.
 * **dcon** _con?_ _$TXARRAY_ _$RXARRAY_  
   Reads or writes data from/to remote device with DCON protocol.  
-   _$TXARRAY_ must have at least 5 elements:  
+  _$TXARRAY_ must have at least 5 elements:  
 
-  `[0]  delimiter character          [$, #, %, @]`  
-  `[1]  address   hexadecimal number [00-FF]`  
-  `[2]  command   hexadecimal number [00-FF]`  
-  `[3]  checksum  hexadecimal number [00-FF]`  
-  `[4-] data      hexadecimal number [00-FF]`  
+  `[0]  delimiter [$, #, %, @]`  
+  `[1]  address   [00-FF]`  
+  `[2]  command`  
+  `[3]  data`  
+  `[4]  checksum  [0/1]`  
 
-  _$RXARRAY_ must have at least 4 elements. If necessary, it is resized  by the command.  
+  _$RXARRAY_ must have at least 2 elements. If necessary, it is resized  by the command.  
 
-  `[0]  delimiter character          [!, ?]`  
-  `[1]  address   hexadecimal number [00-FF]`  
-  `[2]  checksum  hexadecimal number [00-FF]`  
-  `[3-] data      hexadecimal number [00-FF]`  
-
-  If the checksum is not required, set the element to a value other than [00-FF], e.g. : XX.  
+  `[0]  delimiter character          [!, ?, >]`  
+  `[1]  data`  
 
 * **mbgw** _con?_ _con?_  
   Start internal Modbus slave/server for remote access own registers.

@@ -83,11 +83,18 @@ It is also possible to observe the values of up to four variables during
 runtime and to keep the final values​of constants and variables created
 during runtime.
 
-<a name="serial-connection"></a>
+<a name="raw-serial-connection"></a>
 
-### Serial connection
+### Raw serial connection
 
-The program also provides the possibility to send and receive raw data
-via a serial port, and also includes a very simple serial console. The
-display of sent and received data can be turned off or raw text and
-hexadecimal viewing can be selected.
+The program provides the possibility to send and receive raw data via a
+serial port, and also includes a very simple serial console. The display of sent
+and received data can be turned off or raw text and hexadecimal viewing can be
+selected.
+
+<a name="serial-connection-with-dcon-protocol"></a>
+
+### Serial connection with DCON protocol
+
+The program also provides the possibility to send and receive data with DCON
+protocol via a serial port.

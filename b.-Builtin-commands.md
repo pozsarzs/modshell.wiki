@@ -139,12 +139,15 @@ Notes:
   ttyUSB0, ttyAMA0 etc.). _BAUDRATE_ must be: 1200; 2400; 4800; 9600; 19200;
   38400; 57600 or 115200. _DATABIT_ must be 7 or 8, _PARITY_ must be E/N/O
   (even/none/odd). _STOPBIT_ must be 1 or 2.
-* **set** _pro?_ _ascii_|_rtu_ _[$]UID_  
+* **set** _pro?_ _ascii_|_rtu_ _[$]ID_  
   Sets protocol (_pro?_) to Modbus/ASCII (_ascii_) or Modbus/RTU (_rtu_).
-  Unit ID (_UID_) must be between 1-247.
+  Unit ID (_ID_) must be between 1-247.
 * **set** _pro?_ _tcp_ _[$]IP\_ADDRESS_  
   Sets protocol (_pro?_) to Modbus/TCP (_tcp_). Address of remote device
   (_IP\_ADDRESS_) must be in a.b.c.d format, with values between 1-255.
+* **set** _pro?_ _dcon_ _[$]ADDRESS_  
+  Sets protocol (_pro?_) to DCON (_dcon_). Address of remote device
+  (_ADDRESS_) must be between 1-255.
 * **set** _con?_ _dev?_ _pro?_  
   Assigns a device (_dev?_) and a protocol (_pro?_) to a connection
   (_con?_). ? number must be 0-7.

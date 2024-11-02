@@ -198,8 +198,6 @@ in the program directory).
   Clears content of an array.
 * **arrfill** _ARRAY_ _[$]DATA_  
   Fills an array with _[$]DATA_.
-* **arrsize** _ARRAY_ _[[$]SIZE]_  
-  Sets size of an array.
 * **ascii** _[dec|hex]_  
   Shows ASCII table (0-127 characters) with decimal or hexadecimal numbers.
 * **beep**  
@@ -239,6 +237,8 @@ in the program directory).
   Exits from program.
 * **for** _$VARIABLE_ _[$]VALUE1_ **to** _[$]VALUE2_ **do** _COMMAND_  
   Loop iteration. Increments _$VARIABLE_ from _[$]VALUE1_ to  _[$]VALUE2_ and does _COMMAND_.
+* **getarrsize** _ARRAY_ _$TARGET_  
+  Gets size of an array and placed in _$TARGET_.
 * **goto** _LABEL_  
   Jumps to specified label (only in script).
 * **help** _[[$]COMMAND]_  
@@ -249,6 +249,8 @@ in the program directory).
   Define label (only in script).
 * **let** _$VARIABLE_ _[$]VALUE_  
   Sets value of a variable or constant _$VARIABLE_ to value _[$]VALUE_.
+* **let** _$VARIABLE_ _nul_  
+  Clear  variable content.
 * **pause** [_[$]TIME_]  
   Waits for a keystroke or specified time.
 * **print** _dinp_|_coil_|_ireg_|_hreg_ _[$]ADDRESS_ [_[$]COUNT_] _[-n]_  
@@ -261,6 +263,8 @@ in the program directory).
 * **print** "_message_" _[-n]_  
   Prints a single line message. The -n parameter does not raise a line
   and the cursor does not return to the beginning of the line.
+* **setarrsize** _ARRAY_ _[[$]SIZE]_  
+  Sets size of an array.
 * **var**  
   Prints all defined variables with their values.
 * **var** _VARIABLE_ [_[$]VALUE_]  

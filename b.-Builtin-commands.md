@@ -78,19 +78,24 @@ Notes:
   (_con?_) must be between 0-7, register start _ADDRESS_ and the
   _COUNT_ must be between 1-9999.
 * **dcon** _con?_ _$TXARRAY_ _$RXARRAY_  
-  Reads or writes data from/to remote device with DCON protocol.  
-  _$TXARRAY_ must have at least 5 elements:  
+  Reads or writes data from/to remote device with DCON protocol. The command
+  takes the input data from the _$TXARRAY_ array, the output data is placed in
+  the _$RXARRAY_. Both arrays can only be variable arrays. If necessary, arrays
+  are resized by the command.  
+
+  _$TXARRAY_:
 
   `[0]  delimiter [$, #, %, @]`  
-  `[1]  address   [00-FF]`  
-  `[2]  command`  
-  `[3]  data`  
-  `[4]  checksum  [0/1]`  
+  `[1]  command`  
+  `[2]  input data`  
+  `[3]  checksum enable/disable [1/0]`  
 
-  _$RXARRAY_ must have at least 2 elements. If necessary, it is resized  by the command.  
+  _$RXARRAY_:
 
-  `[0]  delimiter character          [!, ?, >]`  
-  `[1]  data`  
+  `[0]  delimiter [!, ?, >]`  
+  `[1]  command (non used)`  
+  `[2]  output data`  
+  `[3]  checksum, output data is correct or not [1/0]`  
 
 * **mbgw** _con?_ _con?_  
   Start internal Modbus slave/server for remote access own registers.
@@ -156,6 +161,7 @@ Notes:
   The project directory will also be created with this name.
 * **set** _timeout_ [$]TIMEOUT  
   Sets the connection timeout in s.
+  This number must be 1-60.
 
 <a name="file-operation-commands"></a>
 

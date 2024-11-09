@@ -10,7 +10,7 @@ The program is designed for DOS, Windows and Unix-like operating systems.
 First user test release.
 - `chkdevlock`/`rmdevlock` commands (only *nix versions),
 - `color` -> `set color`command: sets all default colors,
-- `color` command: sets temporary foreground and background color,
+- `textcolor` command: sets temporary foreground and background color,
 - `exist` command,
 - DCON protocol support,
 - Modbus/TCP communication (Unix-like OS and Windows versions),

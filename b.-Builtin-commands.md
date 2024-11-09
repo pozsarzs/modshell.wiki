@@ -156,6 +156,15 @@ Notes:
 * **set** _con?_ _dev?_ _pro?_  
   Assigns a device (_dev?_) and a protocol (_pro?_) to a connection
   (_con?_). ? number must be 0-7.
+* **set** _color_ _[$]FOREGROUND_ _[$]BACKGROUND_  _[$]RXDTEXT_ _[$]TXDTEXT_ _[$]VARMON_  
+  Sets all default colors in CLI and TUI mode.  
+
+  _Colors:_  
+    `0: black  4: red         8: darkgray    12: lightred`  
+    `1: blue   5: magenta:    9: lightblue   13: lightmagenta`  
+    `2: green  6: brown      10: lightgreen  14: yellow`  
+    `3: cyan   7: lightgray  11: lightcyan   15: white`  
+
 * **set** _project_ [$]PROJECT_NAME  
   Sets the project name. The name cannot contain spaces or special characters.
   The project directory will also be created with this name.
@@ -216,15 +225,6 @@ in the program directory).
   Defines new _SIZE_ size _ARRAY_ constant array.
 * **cls**  
   Clears screen.
-* **color** _[$]FOREGROUND_ _[$]BACKGROUND_  _[$]RXDTEXT_ _[$]TXDTEXT_ _[$]VARMON_  
-  Sets foreground and background color in full screen mode.
-
-  _Colors:_  
-    `0: black  4: red         8: darkgray    12: lightred`  
-    `1: blue   5: magenta:    9: lightblue   13: lightmagenta`  
-    `2: green  6: brown      10: lightgreen  14: yellow`  
-    `3: cyan   7: lightgray  11: lightcyan   15: white`  
-
 * **const** _CONSTANT_ _[[$]VALUE]_  
   Defines new constant (_CONSTANT_) and assign value (_VALUE_). Use a backslash
   before a space.
@@ -269,8 +269,18 @@ in the program directory).
 * **print** "_message_" _[-n]_  
   Prints a single line message. The -n parameter does not raise a line
   and the cursor does not return to the beginning of the line.
+* **printcolor** _[$]FOREGROUND_|_255_ _[$]BACKGROUND_|_255_
+  Sets temporary foreground and background colors for `print` command in CLI and TUI mode.
+  Value _255_ sets color to default.  
 * **setarrsize** _ARRAY_ _[[$]SIZE]_  
   Sets size of an array.
+
+  _Colors:_  
+    `0: black  4: red         8: darkgray    12: lightred`  
+    `1: blue   5: magenta:    9: lightblue   13: lightmagenta`  
+    `2: green  6: brown      10: lightgreen  14: yellow`  
+    `3: cyan   7: lightgray  11: lightcyan   15: white`  
+
 * **var**  
   Prints all defined variables with their values.
 * **var** _VARIABLE_ [_[$]VALUE_]  

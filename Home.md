@@ -15,7 +15,7 @@ First user test release.
 - DCON protocol support,
 - Modbus/TCP communication (Unix-like OS and Windows versions),
 - support for variable and constant arrays,
-- syntax highlighter file for applications using GTKSourceView (for example: Builder, Geany, Gedit, Mousepad, Pluma, Scribes),
+- syntax highlighter file for editors using GtkSourceView (for example: Builder, Geany, Gedit, Mousepad, Pluma, Scribes),
 - syntax highlighting file for Notepad++ (Windows only) and
 - syntax highlighting file for Vim/Neovim.
 

@@ -52,10 +52,10 @@
   Get configuration of a device #2.
 * **reset** project  
   Reset project name (project name will be 'default').
-* **set** dev0 net /dev/enp0s7 502  
-  Set device #0 to '/dev/enp0s7' ethernet device with 502 port.
-* **set** dev0 net /dev/enp0s7 $P  
-  Set device #0 to '/dev/enp0s7' ethernet device with value of the $P port.
+* **set** dev0 net /dev/enp0s7 192.168.10.11 502  
+  Set device #0 to '/dev/enp0s7' ethernet device with 192.168.10.11 IP-address and 502 port.
+* **set** dev0 net /dev/enp0s7 $A $P  
+  Set device #0 to '/dev/enp0s7' ethernet device with value of the $A IP-address and $P port.
 * **set** dev1 ser ttyS0 9600 8 N 1  
   Set device #1 to /dev/ttyS0 serial device, with 9600 baud, 8 databits,
   without parity check and 1 stopbit.
@@ -67,8 +67,6 @@
   parity check and $t stopbit.
 * **set** pro0 ascii 100  
   Set protocol #0 to Modbus/ASCII with 100 unit ID (slave).
-* **set** pro2 tcp 192.168.100.2  
-  Set protocol #2 to Modbus/TCP with IP address of server.
 * **set** con0 dev0 pro2  
   Assigns a device #0 and protocol #2 to connection #0.
 * **set** project temp_meter  

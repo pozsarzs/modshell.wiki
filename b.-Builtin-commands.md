@@ -117,6 +117,18 @@ Notes:
   Number of device (\fIdev?\fP) must be between 0-7.
 * **serwrite** [_dev?_] _"MESSAGE"_  
   Writes "MESSAGE" to serial device. Number of device (_dev?_) must be between 0-7.
+* **tcpcons** [_dev?_]  
+  Opens a simple TCP console. Data traffic is logged to the project directory
+  named _console.log_. Number of device (_dev?_) must be between 0-7.
+* **tcpread** [_dev?_] [_$TARGET_]  
+  Reads string with TCP from network device to variable _$TARGET_ or write screen.
+  Number of device (_dev?_) must be between 0-7.
+* **tcpwrite** [_dev?_] _$MESSAGE_  
+  Writes string with TCP to network device from _$MESSAGE_.
+  Number of device (\fIdev?\fP) must be between 0-7.
+* **tcpwrite** [_dev?_] _"MESSAGE"_  
+  Writes "MESSAGE" with TCP to network device. Number of device (_dev?_) must be
+  between 0-7.
 * **writereg** _con?_ _coil_|_hreg_ _[$]ADDRESS_ [_[$]COUNT_]  
   Writes data to one or more remote registers. Number of connection
   (_con?_) must be between 0-7, register start address and the count must be

@@ -97,6 +97,11 @@ Notes:
   `[2]  output data`  
   `[3]  checksum, output data is correct or not [1/0]`  
 
+* **hart** _con?_ _$TXARRAY_ _$RXARRAY_  
+  Reads or writes data from/to remote device with HART protocol. The command
+  takes the input data from the _$TXARRAY_ array, the output data is placed in
+  the _$RXARRAY_. Both arrays can only be variable arrays. If necessary, arrays
+  are resized by the command.  
 * **mbgw** _con?_ _con?_  
   Start internal Modbus slave/server for remote access own registers.
 * **mbsrv** _con?_  
@@ -128,6 +133,18 @@ Notes:
   Number of device (\fIdev?\fP) must be between 0-7.
 * **tcpwrite** [_dev?_] _"MESSAGE"_  
   Writes "MESSAGE" with TCP to network device. Number of device (_dev?_) must be
+  between 0-7.
+* **udpcons** [_dev?_]  
+  Opens a simple UDP console. Data traffic is logged to the project directory
+  named _console.log_. Number of device (_dev?_) must be between 0-7.
+* **udpread** [_dev?_] [_$TARGET_]  
+  Reads string with UDP from network device to variable _$TARGET_ or write screen.
+  Number of device (_dev?_) must be between 0-7.
+* **udpwrite** [_dev?_] _$MESSAGE_  
+  Writes string with UDP to network device from _$MESSAGE_.
+  Number of device (\fIdev?\fP) must be between 0-7.
+* **udpwrite** [_dev?_] _"MESSAGE"_  
+  Writes "MESSAGE" with UDP to network device. Number of device (_dev?_) must be
   between 0-7.
 * **writereg** _con?_ _coil_|_hreg_ _[$]ADDRESS_ [_[$]COUNT_]  
   Writes data to one or more remote registers. Number of connection
@@ -245,9 +262,9 @@ in the program directory).
   Shows system date and time.
 * **date** [_$TARGET_]  
   Shows or write into _$TARGET_ variable system date and time.
-* **echo** [_off_|_on_|_hex_]  
-  Queries local echo status or enable/disable it for serial connections.
-  Hex means the hexadecimal representation of the bytes.
+* **echo** [_off_|_an_|_hex_]  
+  Queries and change local echo and input mode for connection.
+  AN means alphanumerical, Hex means the hexadecimal representation of the bytes.
 * **exit**  
   Exits from program.
 * **for** _$VARIABLE_ _[$]VALUE1_ **to** _[$]VALUE2_ **do** _COMMAND_  

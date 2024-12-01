@@ -7,6 +7,20 @@
 | **3** | The specified script file cannot be loaded.     |
 | **4** | Script buffer is full.                          |
 
+**TCPEchoServer**
+| value |                   meaning                       |
+|:-----:|-------------------------------------------------|
+| **0** | Normal exit.                                    |
+| **1** | Invalid command line paramneter.                |
+| **2** | Socket R/W error.                               |
+
+**UDPEchoServer**
+| value |                   meaning                       |
+|:-----:|-------------------------------------------------|
+| **0** | Normal exit.                                    |
+| **1** | Invalid command line paramneter.                |
+| **2** | Socket R/W error.                               |
+
 **XModShell**
 | value |                   meaning                       |
 |:-----:|-------------------------------------------------|

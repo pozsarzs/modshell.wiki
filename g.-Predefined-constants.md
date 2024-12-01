@@ -1,6 +1,9 @@
 |name    |value                              |
 |--------|-----------------------------------|
 |$?      |exit value of the commands         |
+|$B01    |150 (baud)                         |
+|$B03    |300 (baud)                         |
+|$B06    |600 (baud)                         |
 |$B1     |1200 (baud)                        |
 |$B2     |2400 (baud)                        |
 |$B4     |4800 (baud)                        |

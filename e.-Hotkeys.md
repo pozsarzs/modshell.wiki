@@ -18,7 +18,9 @@ keys (**ALT**-**?**) only make typing easier.
 | **SHIFT**-**F2** | savescr          |
 | **SHIFT**-**F3** | loadscr          |
 | **SHIFT**-**F4** | edit             |
-| **SHIFT**-**F4** | erase            |
+| **SHIFT**-**F7** | tcpcons          |
+| **SHIFT**-**F8** | erase            |
+| **SHIFT**-**F9** | input swap       |
 | **ALT**-**C**    | conv             |
 | **ALT**-**E**    | expreg           |
 | **ALT**-**G**    | get              |

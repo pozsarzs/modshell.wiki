@@ -103,8 +103,8 @@
   Removes 2nd record from the crontable.
 * **echo**  
   Query local echo status.
-* **echo** on  
-  Enable local echo it for serial connections.
+* **echo** an  
+  Enable local echo with alphanumerical representation of the bytes.
 * **echo** hex  
   Enable local echo with hexadecimal representation of the bytes.
 * **help**  

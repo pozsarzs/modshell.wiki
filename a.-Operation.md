@@ -63,7 +63,7 @@ only import from INI and XML format files.
 The program has a simple serial and a TCP console whose traffic is logged
 in the project directory as console.log.
 
-On exit, the command line history, echo mode and colors are preserved.
+On exit, the command line history, input and echo mode and colors are preserved.
 
 The program also has basic file and directory management commands.
 
@@ -99,11 +99,27 @@ selected.
 The program also provides the possibility to send and receive data with DCON
 protocol via a serial port.
 
+<a name="serial-connection-with-hart-protocol"></a>
+
+### Serial connection with HART protocol
+
+The program also provides the possibility to send and receive data with HART
+protocol via a serial port.
+
 <a name="raw-tcp-connection"></a>
 
 ### Raw TCP connection
 
 The program provides the possibility to send and receive raw data via network
 device with TCP, and also includes a very simple TCP console. The display of sent
+and received data can be turned off or raw text and hexadecimal viewing can be
+selected.
+
+<a name="raw-udp-connection"></a>
+
+### Raw UDP connection
+
+The program provides the possibility to send and receive raw data via network
+device with UDP, and also includes a very simple UDP console. The display of sent
 and received data can be turned off or raw text and hexadecimal viewing can be
 selected.

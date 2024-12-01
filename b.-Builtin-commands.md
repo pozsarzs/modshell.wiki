@@ -171,8 +171,8 @@ Notes:
 * **set** _dev?_ _ser_ _[$]DEVICE_ _[$]BAUDRATE_ _[$]DATABIT_ _[$]PARITY_ _[$]STOPBIT_  
   Sets device (_dev?_) to serial (_ser_) device. Device number must be
   between 0-7. The _DEVICE_ name is the name of the adapter (e.g. com1, ttyS0,
-  ttyUSB0, ttyAMA0 etc.). _BAUDRATE_ must be: 1200; 2400; 4800; 9600; 19200;
-  38400; 57600 or 115200. _DATABIT_ must be 7 or 8, _PARITY_ must be E/N/O
+  ttyUSB0, ttyAMA0 etc.). _BAUDRATE_ must be: 150, 300, 600, 1200, 2400, 4800, 9600,
+  19200, 38400, 57600 or 115200. _DATABIT_ must be 7 or 8, _PARITY_ must be E/N/O
   (even/none/odd). _STOPBIT_ must be 1 or 2.
 * **set** _pro?_ _ascii_|_rtu_|_tcp_ _[$]ID_  
   Sets protocol (_pro?_) and Unit ID. Unit ID (_ID_) must be between 1-247.

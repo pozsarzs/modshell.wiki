@@ -63,7 +63,8 @@ only import from INI and XML format files.
 The program has a simple serial and a TCP console whose traffic is logged
 in the project directory as console.log.
 
-On exit, the command line history, input and echo mode and colors are preserved.
+On exit, the command line history, input, echo and send method and colors
+are preserved.
 
 The program also has basic file and directory management commands.
 

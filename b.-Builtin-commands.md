@@ -262,9 +262,9 @@ in the program directory).
   Shows system date and time.
 * **date** [_$TARGET_]  
   Shows or write into _$TARGET_ variable system date and time.
-* **echo** [_off_|_an_|_hex_]  
-  Queries and change local echo and input mode for connection.
-  AN means alphanumerical, Hex means the hexadecimal representation of the bytes.
+* **echometh** [_off_|_an_|_hex_]  
+  Queries and change local echo method for connection.
+  _AN_ means alphanumerical, _hex_ means the hexadecimal representation of the bytes.
 * **exit**  
   Exits from program.
 * **for** _$VARIABLE_ _[$]VALUE1_ **to** _[$]VALUE2_ **do** _COMMAND_  
@@ -277,12 +277,17 @@ in the program directory).
   Shows description or usage of the builtin commands.
 * **if** _[$]VALUE1_ _RELATIONAL_SIGN_ _[$]VALUE2_ **then** _COMMAND_  
   Selection statement. _RELATIONAL__SIGN_: < <= = >= >.
+* **inputmeth** [_an_|_hex_|_swap_]
+  Queries or changes local input method for connection.
+  _AN_ means alphanumerical, _hex_ means the hexadecimal representation of the bytes.
 * **label** _LABEL_  
   Define label (only in script).
 * **let** _$VARIABLE_ _[$]VALUE_  
   Sets value of a variable or constant _$VARIABLE_ to value _[$]VALUE_.
 * **let** _$VARIABLE_ _nul_  
   Clear  variable content.
+* **macro** _NAME_ _"command with parameters"_
+  Make one-line macro.
 * **pause** [_[$]TIME_]  
   Waits for a keystroke or specified time.
 * **print** _dinp_|_coil_|_ireg_|_hreg_ _[$]ADDRESS_ [_[$]COUNT_] _[-n]_  
@@ -298,6 +303,9 @@ in the program directory).
 * **printcolor** _[$]FOREGROUND_|_255_ _[$]BACKGROUND_|_255_
   Sets temporary foreground and background colors for `print` command in CLI and TUI mode.
   Value _255_ sets color to default.  
+* **sendmeth** [_chr_|_str_|_swap_]
+  Queries or changes send method for connection.
+  _Chr_ means char-to-char, _str_ means string sending.
 * **setarrsize** _ARRAY_ _[[$]SIZE]_  
   Sets size of an array.
 

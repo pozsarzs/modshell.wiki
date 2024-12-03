@@ -286,7 +286,7 @@ in the program directory).
   Sets value of a variable or constant _$VARIABLE_ to value _[$]VALUE_.
 * **let** _$VARIABLE_ _nul_  
   Clear  variable content.
-* **macro** _NAME_ _"command with parameters"_
+* **macro** _NAME_ _command with parameters_
   Make one-line macro.
 * **pause** [_[$]TIME_]  
   Waits for a keystroke or specified time.

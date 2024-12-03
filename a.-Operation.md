@@ -23,11 +23,15 @@ between the preset connections. In all cases, the data is sent to or read
 from the internal buffer. The size of the buffer is suitable for storing
 2*9999 logical and word values of the same size.
 
-One hundred and twenty-eight variables and sixteen array
-(which can also be constants) can be created in the program, to which
-we can assign a value of any type (eg.: string, boolean or integer register
-value, real number, etc.). Variables and constants can be used to perform
-logical and arithmetical operations, and can be used to pass values to commands.
+128 variables and 32 arrays (which can also be constants) can be created in
+the program, to which we can assign a value of any type (eg.: string, boolean
+or integer register value, real number, etc.). Variables and constants can be
+used to perform logical and arithmetical operations, and can be used to pass
+values to commands.
+
+It is possible to create 32 single-line macros to replace frequently used longer
+commands. The program includes 3 pre-created macros, the content of which can
+also be changed.
 
 <a name="projects"></a>
 
@@ -79,9 +83,9 @@ The loaded script can be edited with a line editor, saved to disk or
 deleted from the buffer. The graphical version has a simple editor window
 with syntax highlighting instead of the line editor.
 
-Variables and constants defined before running the script will be deleted.
-It is also possible to observe the values of up to four variables during
-runtime and to keep the final values​of constants and variables created
+Variables, constants and macros defined before running the script will be
+deleted. It is also possible to observe the values of up to four variables
+during runtime and to keep the final values​of constants and variables created
 during runtime.
 
 <a name="raw-serial-connection"></a>

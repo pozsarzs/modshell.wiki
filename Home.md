@@ -28,6 +28,7 @@ First user test release.
 - new command `tcpcons`, `tcpread`, `tcpwrite`;  
 - new command `udpcons`, `udpread`, `udpwrite`;  
 - new menu items in the main menu for quick execution of Modbus R/W commands;  
+- new menu items for show and edit all register's value in a big table;  
 - new serial baudrates: 150, 300, 600 baud;
 - serial echo server utility for testing connectivity;  
 - serial ModBus traffic monitor utility;

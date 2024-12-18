@@ -1,9 +1,9 @@
 Notes:
-  - register: local buffer register;
-  - remote register: register of the connected device;
+  - Register is the local buffer register, and remote register is the register of the connected device.  
   - The '$' sign indicates value of a variable or constant not a direct value.
   - The symbol '[x]' indicates the element number of a variable or constant array.
   - The exit value of the commands is in the '$?' constant.
+  - Enclose the string in '"' characters, use '\' before a space, and use '^[' in ANSI sequences.  
 
 <a name="arithmetical-commands"></a>
 
@@ -104,6 +104,10 @@ Notes:
   are resized by the command.  
 * **mbgw** _con?_ _con?_  
   Start internal Modbus slave/server for remote access own registers.
+* **mbmon** [_con?_]  
+  Opens a simple serial monitor for decode Modbus/ASCII or RTU telegrams.
+  The decoded traffic is saved to the project directory named _mbmon.log_.
+  Number of connection (_con?_) must be between 0-7.  
 * **mbsrv** _con?_  
   Start  internal  Modbus gateway for access other remote device's registers
   with different communication and/or protocol.
@@ -111,9 +115,6 @@ Notes:
   Reads one or more remote registers. Number of connection (_con?_)
   must be between 0-7, register start _ADDRESS_ and the _COUNT_ must be
   between 1-9999.
-* **sercons** [_dev?_]  
-  Opens a simple serial console. Data traffic is logged to the project directory
-  named _console.log_. Number of device (_dev?_) must be between 0-7.
 * **serread** [_dev?_] [_$TARGET_]  
   Reads string from serial device to variable _$TARGET_ or write screen.
   Number of device (_dev?_) must be between 0-7.

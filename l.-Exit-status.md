@@ -7,6 +7,22 @@
 | **3** | The specified script file cannot be loaded.     |
 | **4** | Script buffer is full.                          |
 
+**SerialMBMonitor**
+| value |                   meaning                       |
+|:-----:|-------------------------------------------------|
+| **0** | Normal exit.                                    |
+| **1** | Bad command line parameter.                     |
+| **2** | The serial port cannot be opened.               |
+| **3** | Serial port is locked.                          |  
+
+**SerialEchoServer**
+| value |                   meaning                       |
+|:-----:|-------------------------------------------------|
+| **0** | Normal exit.                                    |
+| **1** | Bad command line parameter.                     |
+| **2** | The serial port cannot be opened.               |
+| **3** | Serial port is locked.                          |  
+
 **TCPEchoServer**
 | value |                   meaning                       |
 |:-----:|-------------------------------------------------|

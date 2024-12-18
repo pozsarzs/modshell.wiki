@@ -3,6 +3,8 @@
   system or in the settings folder of the program on DOS.
 * **console.log**
   Serial console traffic.
+* **mbmon.log**
+  Decoded Modbus telegrams from serial modbus monitor.  
 * **scriptfiles[.bat]**  
   The script file is used for batch execution of ModShell commands. The
   commands must be entered in the same form as if we were working in the

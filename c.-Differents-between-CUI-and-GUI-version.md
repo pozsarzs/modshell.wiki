@@ -44,7 +44,8 @@ independently as a command interpreter.
 |Registers            |Save registers            |      |savereg       |with file open dialog                  |
 |Registers            |Import registers          |      |impreg        |with file open dialog                  |
 |Registers            |Export registers          |      |expreg        |with file open dialog                  |
-|Registers            |Dump registers            |yes   |dump          |with dialog,in other window            |
+|Registers            |Register table            |      |              |in other window                        |
+|Registers            |Dump registers            |yes   |dump          |with dialog                            |
 |Script               |Load script..             |yes   |loadscr       |with file open dialog                  |
 |Script               |Save script..             |      |savescr       |with file open dialog                  |
 |Script               |List script               |yes   |list          |                                       |

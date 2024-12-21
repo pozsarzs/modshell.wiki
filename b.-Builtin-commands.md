@@ -72,11 +72,11 @@ Notes:
 * **copyreg** _con?_ _dinp_|_coil_ _con?_ _coil?_ _[$]ADDRESS_ [_[$]COUNT_]  
   Copies logical data between connections (_con?_). Number of connection
   (_con?_) must be between 0-7, register start _ADDRESS_ and the
-  _COUNT_ must be between 1-9999.
+  _COUNT_ must be between 0-9998.
 * **copyreg** _con?_ _ireg_|_hreg_ _con?_ _hreg?_ _[$]ADDRESS_ [_[$]COUNT_]  
   Copies numeral data between connections (_con?_). Number of connection
   (_con?_) must be between 0-7, register start _ADDRESS_ and the
-  _COUNT_ must be between 1-9999.
+  _COUNT_ must be between 0-9998.
 * **dcon** _con?_ _$TXARRAY_ _$RXARRAY_  
   Reads or writes data from/to remote device with DCON protocol. The command
   takes the input data from the _$TXARRAY_ array, the output data is placed in
@@ -114,7 +114,7 @@ Notes:
 * **readreg** _con?_ _dinp_|_coil_|_ireg_|_hreg_ _[$]ADDRESS_ [\f[$]ICOUNT]  
   Reads one or more remote registers. Number of connection (_con?_)
   must be between 0-7, register start _ADDRESS_ and the _COUNT_ must be
-  between 1-9999.
+  between 0-9998.
 * **serread** [_dev?_] [_$TARGET_]  
   Reads string from serial device to variable _$TARGET_ or write screen.
   Number of device (_dev?_) must be between 0-7.
@@ -150,7 +150,7 @@ Notes:
 * **writereg** _con?_ _coil_|_hreg_ _[$]ADDRESS_ [_[$]COUNT_]  
   Writes data to one or more remote registers. Number of connection
   (_con?_) must be between 0-7, register start address and the count must be
-  between 1-9999.
+  between 0-9998.
 
 <a name="configuration-commands"></a>
 
@@ -293,7 +293,7 @@ in the program directory).
   Waits for a keystroke or specified time.
 * **print** _dinp_|_coil_|_ireg_|_hreg_ _[$]ADDRESS_ [_[$]COUNT_] _[-n]_  
   Prints content of the one or more registers. Register start _ADDRESS_ and
-  the _COUNT_ must be between 1-9999. The -n parameter does not raise a line
+  the _COUNT_ must be between 0-9998. The -n parameter does not raise a line
   and the cursor does not return to the beginning of the line.
 * **print** _$VARIABLE_  _[-n]_  
   Prints value of the _$VARIABLE_. The -n parameter does not raise a line
@@ -376,13 +376,13 @@ in the program directory).
   Dumps one page register content from _ADDRESS_ in binary/hexadecimal format
   to a table.
 * **let** _dinp_|_coil_|_ireg_|_hreg_ _[$]ADDRESS_ _[$]VALUE_  
-  Sets value of a register. Register start address must be between 1-9999.
+  Sets value of a register. Register start address must be between 0-9998.
   If register type is discrete input (_dinp_) and coil
   (_coil_), _VALUE_ must be 0/1, l/h or false/true. If it is input register
   (_ireg_) or holding register (_hreg_), _VALUE_ must be 0-65535.
 * **let** _$VARIABLE_ _dinp_|_coil_|_ireg_|_hreg_ _[$]ADDRESS_  
   Set value of a variable _$VARIABLE_ from register content. Register start address
-  and must be between 1-9999, If register type is discrete input (_dinp_) and coil
+  and must be between 0-9998, If register type is discrete input (_dinp_) and coil
   (_coil_), value will be 0/1, if it is input register
   (_ireg_) or holding register (_hreg_), value of the variable will be 0-65535.
 

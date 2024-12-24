@@ -3,20 +3,22 @@ communicate with connected equipment using Modbus/ASCII, Modbus/RTU and
 Modbus/TCP protocols. The basic communication protocol of the program is Modbus,
 but DCON and HART was also implemented due to communication with other devices.
 The range of foreign protocols may be expanded later. The program is designed
-for DOS, Windows and Unix-like operating systems.
+for DOS, Windows and Unix-like operating systems. (The Modbus/TCP and HART support
+feature will be available from v0.1-beta2 release.)
 
 ### Releases
 **v0.1-beta1:**  
 First user test release.
+- Elimination of confusion between the terms 'register number' and 'data address';
+- passing parameters from the operating system command line to the script in interpreter mode;
 - ANSI escape sequences support (only DOS and *nix like systems);
 - command `color` -> `set color`, sets all default colors (CLI and TUI);  
 - command `echo` -> `echometh`, parameters: off|on|hex|swap -> off|an|hex|swap;
 - commands `sercons`, `tcpcons`, `udpcons`: character-to-character or string sending, with alphanumerical or hexadecimal input, with or without alphanumerical or hexhexadecimal echo;  
 - commands `serwrite`, `tcpwrite`, `udpwrite`: alphanumerical or hexadecimal input, with or without alphanumerical or hexadecimal echo;
 - DCON protocol support;  
-- HART protocol support;  
 - main menu for all consoles in GUI version;  
-- Modbus/TCP communication on Unix-like OS and Windows;  
+- Modbus register number/address converter utilitys (in your own scripting language);
 - modified source code structure of XModshell;  
 - new command `chkdevlock`/`rmdevlock` (only *nix systems);  
 - new command `exist`;  
@@ -35,7 +37,6 @@ First user test release.
 - support for variable and constant arrays;  
 - syntax highlighter file for applications using GTKSourceView (for example: Builder, Geany, Gedit, Mousepad, Pluma, Scribes), for Notepad++ (Windows only) and Vim/Neovim;
 - TCP and UPD echo server utilities for testing connectivity.  
- Only a source package will be released.
 
 **v0.1-alpha3:**  
 The next developer test release with the following changes:

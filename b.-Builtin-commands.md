@@ -272,12 +272,12 @@ in the program directory).
   Loop iteration. Increments _$VARIABLE_ from _[$]VALUE1_ to  _[$]VALUE2_ and does _COMMAND_.
 * **getarrsize** _ARRAY_ _$TARGET_  
   Gets size of an array and placed in _$TARGET_.
-* **goto** _LABEL_  
+* **goto** _[$]LABEL_  
   Jumps to specified label (only in script).
 * **help** _[[$]COMMAND]_  
   Shows description or usage of the builtin commands.
 * **if** _[$]VALUE1_ _RELATIONAL_SIGN_ _[$]VALUE2_ **then** _COMMAND_  
-  Selection statement. _RELATIONAL__SIGN_: < <= = >= >.
+  Selection statement. _RELATIONAL__SIGN_: < <= = >= > <> for numbers and == for strings.
 * **inputmeth** [_an_|_hex_|_swap_]
   Queries or changes local input method for connection.
   _AN_ means alphanumerical, _hex_ means the hexadecimal representation of the bytes.

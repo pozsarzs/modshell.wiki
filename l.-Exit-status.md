@@ -41,3 +41,19 @@
 | value |                   meaning                       |
 |:-----:|-------------------------------------------------|
 | **0** | Normal exit.                                    |
+
+**MBConv**
+| value |                   meaning                       |
+|:-----:|-------------------------------------------------|
+| **0** | Normal exit.                                    |
+| **1** | No parameter.                                   |
+| **2** | Bad register number.                            |
+| **3** | Bad register type.                              |  
+| **4** | Bad address value.                              |  
+
+**NumConv**
+| value |                   meaning                       |
+|:-----:|-------------------------------------------------|
+| **0** | Normal exit.                                    |
+| **1** | No parameter.                                   |
+| **2** | Wrong input value.                              |  

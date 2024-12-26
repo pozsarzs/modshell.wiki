@@ -14,7 +14,7 @@ Notes:
   and the result is placed in _$TARGET_.
 * **avg** _$TARGET_ _[$]VALUE1_ _[$]VALUE2_ _[[$]VALUE3...6]_  
   Calculates average of 2-5 numbers and the result is placed in _$TARGET_.
-* **conv** _$TARGET_ _bin_|_dec_|_hex_|_oct_ _bin_|_dec_|_hex_|_oct_ _[$]VALUE_  
+* **conv** _$TARGET_ _$FROM_|_bin_|_dec_|_hex_|_oct_ _$TO_|_bin_|_dec_|_hex_|_oct_ _[$]VALUE_  
   Converts numbers between binary, decimal, hexadecimal and octal numeral system.
   Result placed in \fI$TARGET\fP variable.
   _VALUE_ must be between 0 and 65535.
@@ -266,8 +266,8 @@ in the program directory).
 * **echometh** [_off_|_an_|_hex_]  
   Queries and change local echo method for connection.
   _AN_ means alphanumerical, _hex_ means the hexadecimal representation of the bytes.
-* **exit**  
-  Exits from program.
+* **exit** _[[$]EXIT_CODE]_  
+  Exits from program or script.
 * **for** _$VARIABLE_ _[$]VALUE1_ **to** _[$]VALUE2_ **do** _COMMAND_  
   Loop iteration. Increments _$VARIABLE_ from _[$]VALUE1_ to  _[$]VALUE2_ and does _COMMAND_.
 * **getarrsize** _ARRAY_ _$TARGET_  

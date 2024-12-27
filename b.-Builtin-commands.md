@@ -104,6 +104,13 @@ Notes:
   are resized by the command.  
 * **mbgw** _con?_ _con?_  
   Start internal Modbus slave/server for remote access own registers.
+* **mbconv** _$TARGET_REGISTER_TYPE_ _$TARGET_ADDRESS_ _[$]REGISTER_NUMBER_  
+  Converts Modbus register number to register type and address. Register number
+  (_[$]REGISTER_NUMBER_) must be 1-9999, 10001-19999, 30001-39999 and 40001-49999.  
+* **mbconv** _$TARGET_NUMBER_ _[$]REGISTER_TYPE_ _[$]ADDRESS_  
+  Converts Modbus register type and address to register number. Register type
+  (_$REGISTER_TYPE_) must be coil, dinp, ireg and hreg. Address (_[$]ADDRESS_)
+  must be 0-9998.  
 * **mbmon** [_con?_]  
   Opens a simple serial monitor for decode Modbus/ASCII or RTU telegrams.
   The decoded traffic is saved to the project directory named _mbmon.log_.
@@ -259,6 +266,9 @@ in the program directory).
   Adds new record to crontable. _rec__num_ may be 1-4.
 * **cron**  [_-r _rec__num_]  
   Shows all or removes specified record from the crontable. _rec__num_ may be 1-4.
+* **datatype** _[$]VALUE_  
+  Specifies the type of the value (_[$]VALUE_). The result will be in the exit
+  code: 0: string, 1: floating-point value, 1: integer value.  
 * **date**  
   Shows system date and time.
 * **date** [_$TARGET_]  

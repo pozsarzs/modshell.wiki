@@ -11,7 +11,7 @@ feature will be available from v0.1-beta2 release.)
 First user test release.
 - Elimination of confusion between the terms 'register number' and 'data address';
 - in interpreter mode, passing parameters from the OS command line to the script and returning the script's exit value to the OS;
-- command verbosity level setting with a predefined variable;
+- in interpreter mode, command verbosity level setting with a predefined variable;
 - ANSI escape sequences support (only DOS and *nix like systems);
 - command `color` -> `set color`, sets all default colors (CLI and TUI);  
 - command `echo` -> `echometh`, parameters: off|on|hex|swap -> off|an|hex|swap;

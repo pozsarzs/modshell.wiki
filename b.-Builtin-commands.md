@@ -104,13 +104,20 @@ Notes:
   are resized by the command.  
 * **mbgw** _con?_ _con?_  
   Start internal Modbus slave/server for remote access own registers.
-* **mbconv** _$TARGET_REGISTER_TYPE_ _$TARGET_ADDRESS_ _[$]REGISTER_NUMBER_  
-  Converts Modbus register number to register type and address. Register number
-  (_[$]REGISTER_NUMBER_) must be 1-9999, 10001-19999, 30001-39999 and 40001-49999.  
-* **mbconv** _$TARGET_NUMBER_ _[$]REGISTER_TYPE_ _[$]ADDRESS_  
-  Converts Modbus register type and address to register number. Register type
-  (_$REGISTER_TYPE_) must be coil, dinp, ireg and hreg. Address (_[$]ADDRESS_)
-  must be 0-9998.  
+* **mbconv** _n2a_|_a2n_ _$ARRAY_
+  Converts Modbus register type and address to register number. The command takes
+  the input data from the _$ARRAY_ array, the output data is placed in the same
+  variable array.
+
+  Variables in the array:  
+
+  `[0]  register number`  
+  `[1]  register type`  
+  `[2]  address`  
+
+  Register number: 1- 9999; 10001-19999; 30001-39999 or 40001-49999. 
+  Register type: coil; dinp; ireg; hreg.  
+  Address: 0- 9998.  
 * **mbmon** [_con?_]  
   Opens a simple serial monitor for decode Modbus/ASCII or RTU telegrams.
   The decoded traffic is saved to the project directory named _mbmon.log_.

@@ -12,7 +12,7 @@ Notes:
 * **add** _$TARGET_ _[$]VALUE1_ _[$]VALUE2_  
   Adds the two values or variables (_[$]VALUE1_ _[$]VALUE2_)
   and the result is placed in _$TARGET_.
-* **avg** _$TARGET_ _[$]VALUE1_ _[$]VALUE2_ _[[$]VALUE3...6]_  
+* **avg** _$TARGET_ _[$]VALUE1_ _[$]VALUE2_ [_[$]VALUE3...6_]  
   Calculates average of 2-5 numbers and the result is placed in _$TARGET_.
 * **conv** _$TARGET_ _$FROM_|_bin_|_dec_|_hex_|_oct_ _$TO_|_bin_|_dec_|_hex_|_oct_ _[$]VALUE_  
   Converts numbers between binary, decimal, hexadecimal and octal numeral system.
@@ -69,11 +69,11 @@ Notes:
 
 ### Communication commands
 
-* **copyreg** _con?_ _dinp_|_coil_ _con?_ _coil?_ _[$]ADDRESS_ [_[$]COUNT_]  
+* **copyreg** _con?_ _$REGTYPE_|_dinp_|_coil_ _con?_ _$REGTYPE_|_coil?_ _[$]ADDRESS_ [_[$]COUNT_]  
   Copies logical data between connections (_con?_). Number of connection
   (_con?_) must be between 0-7, register start _ADDRESS_ and the
   _COUNT_ must be between 0-9998.
-* **copyreg** _con?_ _ireg_|_hreg_ _con?_ _hreg?_ _[$]ADDRESS_ [_[$]COUNT_]  
+* **copyreg** _con?_ _$REGTYPE_|_ireg_|_hreg_ _con?_ _$REGTYPE_|_hreg?_ _[$]ADDRESS_ [_[$]COUNT_]  
   Copies numeral data between connections (_con?_). Number of connection
   (_con?_) must be between 0-7, register start _ADDRESS_ and the
   _COUNT_ must be between 0-9998.
@@ -125,7 +125,7 @@ Notes:
 * **mbsrv** _con?_  
   Start  internal  Modbus gateway for access other remote device's registers
   with different communication and/or protocol.
-* **readreg** _con?_ _dinp_|_coil_|_ireg_|_hreg_ _[$]ADDRESS_ [\f[$]ICOUNT]  
+* **readreg** _con?_ _$REGTYPE_|_dinp_|_coil_|_ireg_|_hreg_ _[$]ADDRESS_ [_[$]ICOUNT_]  
   Reads one or more remote registers. Number of connection (_con?_)
   must be between 0-7, register start _ADDRESS_ and the _COUNT_ must be
   between 0-9998.
@@ -161,7 +161,7 @@ Notes:
 * **udpwrite** [_dev?_] _"MESSAGE"_  
   Writes "MESSAGE" with UDP to network device. Number of device (_dev?_) must be
   between 0-7.
-* **writereg** _con?_ _coil_|_hreg_ _[$]ADDRESS_ [_[$]COUNT_]  
+* **writereg** _con?_ _$REGTYPE_|_coil_|_hreg_ _[$]ADDRESS_ [_[$]COUNT_]  
   Writes data to one or more remote registers. Number of connection
   (_con?_) must be between 0-7, register start address and the count must be
   between 0-9998.
@@ -221,7 +221,7 @@ The specified parameter does not contain a path, the file will be saved in the
 project directory in the user's home directory (on DOS, in project directory
 in the program directory).
 
-* **applog** _[$]LOGFILE_ _$TEXT_ _[$]LEVEL_ _[[$]VALUE1]_ ... _[[$]VALUE4]_  
+* **applog** _[$]LOGFILE_ _$TEXT_ _[$]LEVEL_ [_[$]VALUE1_] ... [_[$]VALUE4_]  
   Appends a record to _$LOGFILE_. The record contains timestamp, message level and the
   text. The level can be 0-4: NOTE, MESSAGE, WARNING, ERROR, DEBUG. The text contains
   the level can contain $$1-$4 variables, these can be specified on the command line.
@@ -231,7 +231,7 @@ in the program directory).
   the level can contain $$1-$4 variables, these can be specified on the command line.
 * **exphis** _PATH\_AND\_FILENAME_  
   Exports command line history to a text file.
-* **expreg** _PATH\_AND\_FILENAME_ _dinp_|_coil_|_ireg_|_hreg_ _ADDRESS_ [_COUNT_]  
+* **expreg** _PATH\_AND\_FILENAME_ _$REGTYPE_|_dinp_|_coil_|_ireg_|_hreg_ _ADDRESS_ [_COUNT_]  
   Exports content of the one or more registers to a text file in CSV, INI
   or XML format. The file format is specified by the destination file extension.
   If the file exists, it will overwrite or append the new data.
@@ -254,7 +254,7 @@ in the program directory).
   Clears content of an array.
 * **arrfill** _ARRAY_ _[$]DATA_  
   Fills an array with _[$]DATA_.
-* **ascii** _[dec|hex]_  
+* **ascii** [_$NUMSYS_|_dec_|_hex_]  
   Shows ASCII table (0-127 characters) with decimal or hexadecimal numbers.
 * **beep**  
   Make a beep.
@@ -266,12 +266,12 @@ in the program directory).
   Defines new _SIZE_ size _ARRAY_ constant array.
 * **cls**  
   Clears screen.
-* **const** _CONSTANT_ _[[$]VALUE]_  
+* **const** _CONSTANT_ [_[$]VALUE_]  
   Defines new constant (_CONSTANT_) and assign value (_VALUE_). Use a backslash
   before a space.
-* **cron** _rec__num_ _hour_ _minute_  
-  Adds new record to crontable. _rec__num_ may be 1-4.
-* **cron**  [_-r _rec__num_]  
+* **cron** _rec-num_ _hour_ _minute_  
+  Adds new record to crontable. _rec-num_ may be 1-4.
+* **cron**  [_-r _rec-num_]  
   Shows all or removes specified record from the crontable. _rec__num_ may be 1-4.
 * **datatype** _[$]VALUE_  
   Specifies the type of the value (_[$]VALUE_). The result will be in the exit
@@ -283,7 +283,7 @@ in the program directory).
 * **echometh** [_off_|_an_|_hex_]  
   Queries and change local echo method for connection.
   _AN_ means alphanumerical, _hex_ means the hexadecimal representation of the bytes.
-* **exit** _[[$]EXIT_CODE]_  
+* **exit** [_[$]EXIT_CODE_]  
   Exits from program or script.
 * **for** _$VARIABLE_ _[$]VALUE1_ **to** _[$]VALUE2_ **do** _COMMAND_  
   Loop iteration. Increments _$VARIABLE_ from _[$]VALUE1_ to  _[$]VALUE2_ and does _COMMAND_.
@@ -291,7 +291,7 @@ in the program directory).
   Gets size of an array and placed in _$TARGET_.
 * **goto** _[$]LABEL_  
   Jumps to specified label (only in script).
-* **help** _[[$]COMMAND]_  
+* **help** [_[$]COMMAND_]  
   Shows description or usage of the builtin commands.
 * **if** _[$]VALUE1_ _RELATIONAL_SIGN_ _[$]VALUE2_ **then** _COMMAND_  
   Selection statement. _RELATIONAL__SIGN_: < <= = >= > <> for numbers and == for strings.
@@ -312,10 +312,10 @@ in the program directory).
   Prints content of the one or more registers. Register start _ADDRESS_ and
   the _COUNT_ must be between 0-9998. The -n parameter does not raise a line
   and the cursor does not return to the beginning of the line.
-* **print** _$VARIABLE_  _[-n]_  
+* **print** _$VARIABLE_ [_-n_]  
   Prints value of the _$VARIABLE_. The -n parameter does not raise a line
   and the cursor does not return to the beginning of the line.
-* **print** "_message_" _[-n]_  
+* **print** "_message_" [_-n_]  
   Prints a single line message. The -n parameter does not raise a line
   and the cursor does not return to the beginning of the line.
 * **printcolor** _[$]FOREGROUND_|_255_ _[$]BACKGROUND_|_255_
@@ -324,7 +324,7 @@ in the program directory).
 * **sendmeth** [_chr_|_str_|_swap_]
   Queries or changes send method for connection.
   _Chr_ means char-to-char, _str_ means string sending.
-* **setarrsize** _ARRAY_ _[[$]SIZE]_  
+* **setarrsize** _ARRAY_ [_[$]SIZE_]  
   Sets size of an array.
 
   _Colors:_  
@@ -389,7 +389,7 @@ in the program directory).
 
 ### Register handler commands
 
-* **dump** [_[dinp|coil|ireg|hreg] ADDRESS_]  
+* **dump** [_$REGTYPE_|_dinp_|_coil_|_ireg_|_hreg_ _[$]ADDRESS_]  
   Dumps one page register content from _ADDRESS_ in binary/hexadecimal format
   to a table.
 * **let** _dinp_|_coil_|_ireg_|_hreg_ _[$]ADDRESS_ _[$]VALUE_  
@@ -415,7 +415,7 @@ in the program directory).
   Lists loaded script.
 * **loadscr** _[$]PATH_AND_FILENAME_  
   Loads settings of device, protocol and connection from own format files.
-* **run** _[-s]_  
+* **run** [_-s_]  
   Runs loaded script. '-s' parameter means step-by-step program execution.
 * **savescr** _[$]PATH_AND_FILENAME_  
   Saves loaded script to disc.
@@ -431,7 +431,7 @@ in the program directory).
 * **length** _$TARGET_ _[$]VALUE_  
   Puts length of the string (_[$]VALUE_) to _$TARGET_.
 * **lowcase** _$TARGET_ _[$]VALUE_  
-  Converts  string (_[$]VALUE_) to lowercase and the result is placed in _$TARGET_.
+  Converts string (_[$]VALUE_) to lowercase and the result is placed in _$TARGET_.
 * **mklrc** _$TARGET_ _[$]STRING_  
   Make LRC of the _[$]STRING_
 * **mkcrc** _$TARGET_ _[$]STRING_  
@@ -455,14 +455,14 @@ in the program directory).
 
 * **cd**  
   Gets name of the actual directory.
-* **cd** _[[$]PATH_AND_DIRECTORYNAME]_  
-  Changes actual directory to _[[$]PATH_AND_DIRECTORYNAME]_.
+* **cd** [_[$]PATH_AND_DIRECTORYNAME_]  
+  Changes actual directory to _[$]PATH_AND_DIRECTORYNAME_.
 * **chkdevlock** _[$]DEVICE_
   Check _[$]DEVICE_ device lock file.
 * **copy** _[$]PATH_AND_FILENAME_ _[$]NEW_PATH_AND_FILENAME_  
   Copies _[$]PATH_AND_FILENAME_ file to _[$]NEW_PATH_AND_FILENAME_.
-* **dir** _[[$]PATH_AND_DIRECTORYNAME]_  
-  Lists content of actual or _[[$]PATH_AND_DIRECTORYNAME]_ directory.
+* **dir** [_[$]PATH_AND_DIRECTORYNAME_]  
+  Lists content of actual or _[$]PATH_AND_DIRECTORYNAME_ directory.
 * **del** _[$]PATH_AND_FILENAME_  
   Removes _[$]PATH_AND_FILENAME_ file.
 * **exist** _[$]PATH_AND_FILENAME_

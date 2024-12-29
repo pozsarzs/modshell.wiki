@@ -18,6 +18,7 @@ First user test release.
 - commands `sercons`, `tcpcons`, `udpcons`: character-to-character or string sending, with alphanumerical or hexadecimal input, with or without alphanumerical or hexhexadecimal echo;  
 - commands `serwrite`, `tcpwrite`, `udpwrite`: alphanumerical or hexadecimal input, with or without alphanumerical or hexadecimal echo;
 - DCON protocol support;  
+- keywords (coil, hreg, asc, hex, etc.) should also be specified from variables;  
 - main menu for all consoles in GUI version;  
 - Modbus register number/address converter utilitys (in your own scripting language);
 - modified source code structure of XModshell;  
@@ -35,6 +36,7 @@ First user test release.
 - new menu items in the main menu for quick execution of Modbus R/W commands;  
 - new menu items for show and edit all register's value in a big table;  
 - new serial baudrates: 150, 300, 600 baud;
+- direct I/O port access;  
 - serial echo server utility for testing connectivity;  
 - serial ModBus traffic monitor utility;
 - support for variable and constant arrays;  

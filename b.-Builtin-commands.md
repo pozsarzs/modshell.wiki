@@ -467,6 +467,10 @@ in the program directory).
   Removes _[$]PATH_AND_FILENAME_ file.
 * **exist** _[$]PATH_AND_FILENAME_
   Existence of _[$]PATH_AND_FILENAME_ file or directory.
+* **ioread** _[$]BYTE_ _[$]PORT_  
+  Read a byte from an I/O port.  
+* **iowrite** _[$]PORT_ _[$]BYTE_
+  Write a byte to an I/O port.  
 * **md** _[$]PATH_AND_DIRECTORYNAME_  
   Makes _[$]PATH_AND_DIRECTORYNAME_ directory.
 * **rd** _[$]PATH_AND_DIRECTORYNAME_  

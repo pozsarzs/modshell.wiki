@@ -33,10 +33,10 @@ First user test release.
 - new command `sendmeth`;  
 - new command `tcpcons`, `tcpread`, `tcpwrite`;  
 - new command `udpcons`, `udpread`, `udpwrite`;  
+- new commands `ioread` and `iowrite`;
 - new menu items in the main menu for quick execution of Modbus R/W commands;  
 - new menu items for show and edit all register's value in a big table;  
 - new serial baudrates: 150, 300, 600 baud;
-- direct I/O port access;  
 - serial echo server utility for testing connectivity;  
 - serial ModBus traffic monitor utility;
 - support for variable and constant arrays;  

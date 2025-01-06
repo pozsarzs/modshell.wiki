@@ -18,6 +18,7 @@
 |$HOME   |user's home directory                                     |
 |$PI     |value of Pi (3.1415926535897932385)                       |
 |$PRJDIR |directory of the actual project                           |
+|$PRJNAME|name of the actual project                           |
 |$SQRT2  |value of square root of 2                                 |
 |$SQRT3  |value of square root of 3                                 |
 

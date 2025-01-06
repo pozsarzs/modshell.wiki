@@ -30,6 +30,7 @@ First user test release.
 - new command `mbconv`;  
 - new command `mbmon`;  
 - new command `printcolor`(only CLI and TUI);  
+- new command `runmeth`;  
 - new command `sendmeth`;  
 - new command `tcpcons`, `tcpread`, `tcpwrite`;  
 - new command `udpcons`, `udpread`, `udpwrite`;  

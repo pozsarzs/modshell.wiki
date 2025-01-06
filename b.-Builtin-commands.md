@@ -321,11 +321,6 @@ in the program directory).
 * **printcolor** _[$]FOREGROUND_|_255_ _[$]BACKGROUND_|_255_
   Sets temporary foreground and background colors for `print` command in CLI and TUI mode.
   Value _255_ sets color to default.  
-* **sendmeth** [_chr_|_str_|_swap_]
-  Queries or changes send method for connection.
-  _Chr_ means char-to-char, _str_ means string sending.
-* **setarrsize** _ARRAY_ [_[$]SIZE_]  
-  Sets size of an array.
 
   _Colors:_  
     `0: black  4: red         8: darkgray    12: lightred`  
@@ -333,6 +328,13 @@ in the program directory).
     `2: green  6: brown      10: lightgreen  14: yellow`  
     `3: cyan   7: lightgray  11: lightcyan   15: white`  
 
+* **runmeth**  
+  Gets running method (0: in the ModShell, 1: from the shell).  
+* **sendmeth** [_chr_|_str_|_swap_]
+  Queries or changes send method for connection.
+  _Chr_ means char-to-char, _str_ means string sending.
+* **setarrsize** _ARRAY_ [_[$]SIZE_]  
+  Sets size of an array.
 * **var**  
   Prints all defined variables with their values.
 * **var** _VARIABLE_ [_[$]VALUE_]  

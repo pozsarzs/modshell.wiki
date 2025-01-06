@@ -329,7 +329,16 @@ in the program directory).
     `3: cyan   7: lightgray  11: lightcyan   15: white`  
 
 * **runmeth**  
-  Gets running method (0: in the ModShell, 1: from the shell).  
+  Gets running method.  
+
+  _Exit code:_  
+    `0: simple command line`  
+    `1: show useable arguments`  
+    `2: show version and build information`  
+    `3: full sceen command line`  
+    `4: interpreter mode`  
+    `5: GUI mode`  
+
 * **sendmeth** [_chr_|_str_|_swap_]
   Queries or changes send method for connection.
   _Chr_ means char-to-char, _str_ means string sending.

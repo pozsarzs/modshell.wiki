@@ -295,6 +295,8 @@ in the program directory).
   Shows description or usage of the builtin commands.
 * **if** _[$]VALUE1_ _RELATIONAL_SIGN_ _[$]VALUE2_ **then** _COMMAND_  
   Selection statement. _RELATIONAL__SIGN_: < <= = >= > <> for numbers and == for strings.
+* **input** _$TARGET_  [_[$]PROMPT_]  
+  Shows prompt and reads data from console and and placed in \fI$TARGET\fP.  
 * **inputmeth** [_an_|_hex_|_swap_]
   Queries or changes local input method for connection.
   _AN_ means alphanumerical, _hex_ means the hexadecimal representation of the bytes.

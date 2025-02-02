@@ -5,15 +5,15 @@ directory must be included in the PATH.
 
 ### On Unix-like systems
 
-  `Build:      $ ./configure [cui=no] [gui=no] [stagedir=...]`  
+  `Build:      $ ./configure [cui=no] [gui=no] [util=no] [stagedir=...]`  
   `            $ make`  
-  `Install:    # sudo make install`  
-  `Remove:     # make uninstall`  
+  `Install:    $ sudo make install`  
+  `Remove:     $ sudo make uninstall`  
 
 ### On Windows
 
   `Build:      > cd source`  
-  `            > buildw??.bat [/nocui] [/nogui]`  
+  `            > buildw??.bat [/nocui] [/nogui] [/noutil]`  
 
 ### On DOS
 

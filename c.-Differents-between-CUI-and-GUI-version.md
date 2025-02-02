@@ -80,13 +80,3 @@ independently as a command interpreter.
 |Help                 |Homepage                  |      |              |                                       |
 |Help                 |Github                    |      |              |                                       |
 |Help                 |About                     |      |ver           |                                       |
-
-
-
-
-
-
-
-
-
-

@@ -115,7 +115,7 @@
   Set $a variable to 10.
 * **let** $a $b  
   Set $a variable to value of $b.
-* **let** $numbers[11] $i
+* **let** $numbers[11] $i  
   Set 12th (0..11) element of the $numbers array to value of $i.
 * **pause**  
   Wait for a key press.

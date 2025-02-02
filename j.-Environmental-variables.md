@@ -12,3 +12,23 @@
 
 * **LANG**  
   This is the system language on DOS and Unix-like operating systems.
+
+**SerialEchoServer**
+
+* **LANG**  
+  This is the system language on Unix-like operating systems.
+
+**TCPEchoServer**
+
+* **LANG**  
+  This is the system language on Unix-like operating systems.
+
+**UDPEchoServer**
+
+* **LANG**  
+  This is the system language on Unix-like operating systems.
+
+**SerialMBMonitor**
+
+* **LANG**  
+  This is the system language on Unix-like operating systems.

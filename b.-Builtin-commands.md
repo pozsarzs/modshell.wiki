@@ -257,7 +257,7 @@ in the program directory).
 * **ascii** [_$NUMSYS_|_dec_|_hex_]  
   Shows ASCII table (0-127 characters) with decimal or hexadecimal numbers.
 * **beep**  
-  Make a beep.
+  Makes a beep.
 * **carr**  
   Prints all defined constant arrays with their size.
 * **carr** _ARRAY_  
@@ -307,7 +307,7 @@ in the program directory).
 * **let** _$VARIABLE_ _nul_  
   Clear  variable content.
 * **macro** _NAME_ _command with parameters_
-  Make one-line macro.
+  Makes one-line macro.
 * **pause** [_[$]TIME_]  
   Waits for a keystroke or specified time.
 * **print** _dinp_|_coil_|_ireg_|_hreg_ _[$]ADDRESS_ [_[$]COUNT_] _[-n]_  
@@ -446,9 +446,9 @@ in the program directory).
 * **lowcase** _$TARGET_ _[$]VALUE_  
   Converts string (_[$]VALUE_) to lowercase and the result is placed in _$TARGET_.
 * **mklrc** _$TARGET_ _[$]STRING_  
-  Make LRC of the _[$]STRING_
+  Makes LRC of the _[$]STRING_
 * **mkcrc** _$TARGET_ _[$]STRING_  
-  Make CRC of the _[$]STRING_
+  Makes CRC of the _[$]STRING_
 * **ord** _$TARGET_ _[$]VALUE_  
   Converts char value (_[$]VALUE_) to byte value and the result is  placed  in _$TARGET_.
 * **strdel** _$TARGET_ _[$]PLACE_ _[$]COUNT_  
@@ -464,7 +464,7 @@ in the program directory).
 * **upcase** _$TARGET_ _[$]VALUE_  
   Converts  string (_[$]VALUE_) to uppercase and the result is placed in _$TARGET_.
 
-###File and directory management system commands
+### File and directory management system commands
 
 * **cd**  
   Gets name of the actual directory.
@@ -481,9 +481,9 @@ in the program directory).
 * **exist** _[$]PATH_AND_FILENAME_
   Existence of _[$]PATH_AND_FILENAME_ file or directory.
 * **ioread** _[$]BYTE_ _[$]PORT_  
-  Read a byte from an I/O port.  
+  Reads a byte from an I/O port.  
 * **iowrite** _[$]PORT_ _[$]BYTE_
-  Write a byte to an I/O port.  
+  Writes a byte to an I/O port.  
 * **md** _[$]PATH_AND_DIRECTORYNAME_  
   Makes _[$]PATH_AND_DIRECTORYNAME_ directory.
 * **rd** _[$]PATH_AND_DIRECTORYNAME_  
@@ -491,6 +491,6 @@ in the program directory).
 * **ren** _[$]PATH_AND_FILENAME_ _[$]NEW_PATH_AND_FILENAME_  
   Renames a file from _[$]PATH_AND_FILENAME_ to _[$]NEW_PATH_AND_FILENAME_.
 * **rmdevlock** _[$]DEVICE_
-  Remove _[$]DEVICE_ device lock file.
+  Removes _[$]DEVICE_ device lock file.
 * **type** _[$]PATH_AND_FILENAME_  
   Lists content of the _[$]PATH_AND_FILENAME_ file.

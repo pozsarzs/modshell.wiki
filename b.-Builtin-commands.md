@@ -315,7 +315,7 @@ in the program directory).
 * **pause** [_[$]TIME_]  
   Waits for a keystroke or specified time.
 * **pipe** _ARRAY_ _push_|_pop_ _[$]DATA_  
-  Uses an variable array as a FIFO storage.  
+  Uses a variable array as a FIFO storage.  
 * **print** _dinp_|_coil_|_ireg_|_hreg_ _[$]ADDRESS_ [_[$]COUNT_] _[-n]_  
   Prints content of the one or more registers. Register start _ADDRESS_ and
   the _COUNT_ must be between 0-9998. The -n parameter does not raise a line
@@ -353,7 +353,7 @@ in the program directory).
 * **setarrsize** _ARRAY_ [_[$]SIZE_]  
   Sets size of an array.
 * **stack** _ARRAY_ _push_|_pop_ _[$]DATA_  
-  Uses an variable array as a LIFO storage.  
+  Uses a variable array as a LIFO storage.  
 * **var**  
   Prints all defined variables with their values.
 * **var** _VARIABLE_ [_[$]VALUE_]  

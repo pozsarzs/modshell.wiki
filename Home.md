@@ -3,10 +3,25 @@ communicate with connected equipment using Modbus/ASCII, Modbus/RTU and
 Modbus/TCP protocols. The basic communication protocol of the program is Modbus,
 but DCON and HART was also implemented due to communication with other devices.
 The range of foreign protocols may be expanded later. The program is designed
-for DOS, Windows and Unix-like operating systems. (The Modbus/TCP and HART support
-feature will be available from v0.1-beta2 release.)
+for DOS, Windows and Unix-like operating systems.  
 
 ### Releases
+
+**v0.1-beta2:**  
+Second user test release will be with the following changes:
+- [x] new command `abs`;  
+- [ ] new commands `gpioread`, `gpiowrite` (Industrial PC and RaspberryPi GPIO port support);  
+- [x] new command `input`;  
+- [ ] new commands `pipe`, `stack`;  
+- [ ] new command `swp`;  
+- [x] compressed HTML (CHM) help in addition to the existing online Wiki (only XModShell);  
+- [ ] HART protocol support;  
+- [ ] Modbus/TCP communication;  
+- [ ] TCP/UDP communication on DOS;  
+- [x] syntax highlighter and suggestion extension for Visual Studio Code.  
+Only a source package will be released.
+
+
 **v0.1-beta1:**  
 First user test release.
 - Elimination of confusion between the terms 'register number' and 'data address';

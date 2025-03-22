@@ -136,5 +136,6 @@ selected.
 ### Direct I/O access  
 
 The program provides direct, byte-sized reading and writing of hardware I/O
-ports. On Windows operating systems, it uses the included external dynamically
-linked library.  
+ports on PCs and bit-sized reading and writing GPIO ports on Raspberry Pi and
+Industrial PCs. On Windows operating systems, it uses the included external
+dynamically linked library.  

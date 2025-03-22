@@ -75,6 +75,7 @@ independently as a command interpreter.
 |Utilities            |Mini UDP console          |      |              |with dialog, in other window           |
 |Utilities            |Read data with UDP        |      |udpread       |with dialog, on other thread           |
 |Utilities            |Write data with UDP       |      |udpwrite      |with dialog  on other thread           |
+|Help                 |Help                      |yes   |              |HTML help                              |
 |Help                 |Commands                  |yes   |help          |                                       |
 |Help                 |Online wiki               |      |              |                                       |
 |Help                 |Homepage                  |      |              |                                       |

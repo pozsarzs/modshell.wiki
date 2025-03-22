@@ -9,6 +9,8 @@ Notes:
 
 ### Arithmetical commands
 
+* **abs** _$TARGET_ _[$]VALUE_  
+  Calculates absolute value _[$]VALUE_ and the result is placed in _$TARGET_.  
 * **add** _$TARGET_ _[$]VALUE1_ _[$]VALUE2_  
   Adds the two values or variables (_[$]VALUE1_ _[$]VALUE2_)
   and the result is placed in _$TARGET_.
@@ -62,6 +64,8 @@ Notes:
   Calculates square root of _[$]VALUE_ and the result is placed in _$TARGET_.
 * **sub** _$TARGET_ _[$]VALUE1_ _[$]VALUE2_  
   Substract _[$]VALUE2_ from _[$]VALUE1_ and the result is placed in _$TARGET_.
+* **swp** _$VARIABLE1_ _$VARIABLE2_  
+  Swaps value of the _$VARIABLE1_ and _$VARIABLE2_.  
 * **tan** _$TARGET_ _[$]VALUE_  
   Calculates tangent of _[$]VALUE_ and the result is placed in _$TARGET_.
 
@@ -310,6 +314,8 @@ in the program directory).
   Makes one-line macro.
 * **pause** [_[$]TIME_]  
   Waits for a keystroke or specified time.
+* **pipe** _ARRAY_ _push_|_pop_ _[$]DATA_  
+  Uses an variable array as a FIFO storage.  
 * **print** _dinp_|_coil_|_ireg_|_hreg_ _[$]ADDRESS_ [_[$]COUNT_] _[-n]_  
   Prints content of the one or more registers. Register start _ADDRESS_ and
   the _COUNT_ must be between 0-9998. The -n parameter does not raise a line
@@ -346,6 +352,8 @@ in the program directory).
   _Chr_ means char-to-char, _str_ means string sending.
 * **setarrsize** _ARRAY_ [_[$]SIZE_]  
   Sets size of an array.
+* **stack** _ARRAY_ _push_|_pop_ _[$]DATA_  
+  Uses an variable array as a LIFO storage.  
 * **var**  
   Prints all defined variables with their values.
 * **var** _VARIABLE_ [_[$]VALUE_]  
@@ -480,6 +488,10 @@ in the program directory).
   Removes _[$]PATH_AND_FILENAME_ file.
 * **exist** _[$]PATH_AND_FILENAME_
   Existence of _[$]PATH_AND_FILENAME_ file or directory.
+* **gpioread** _[$]BOOLEAN [$]PORT_  
+  Reads a bit from a GPIO port.  
+* **gpiowrite** _[$]PORT [$]BOOLEAN_  
+  Writes a bit to a GPIO port.  
 * **ioread** _[$]BYTE_ _[$]PORT_  
   Reads a byte from an I/O port.  
 * **iowrite** _[$]PORT_ _[$]BYTE_
